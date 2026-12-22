@@ -1,6 +1,7 @@
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
+<script data-page-node-id="Oadip05EDC66xh32mxGU8L" src="/page/page_comm/inject.js"></script>
+<meta data-page-node-id="ilqUVBOCuRVJVVT9s4VQUI" charset="utf-8">
+<meta data-page-node-id="fD2nnUmo0ZhAxSdSMcTndB" content="width=device-width, initial-scale=1" name="viewport">
+<style data-page-node-id="wJ0YX69YqbMbuZOYRLUTrU" data-pnid-children="TCfIXsrEpX43tzXsYcvvVB">
 /* ============================================================
    VA 音乐情感标注台 · 设计令牌
    ============================================================ */
@@ -158,7 +159,7 @@
   color:#fcd34d;font-size:12px;padding:8px 18px;border-bottom:1px solid rgba(251,191,36,.22);}
 
 /* ============================================================ 主体 */
-.va-main{flex:1;min-height:0;display:grid;grid-template-columns:300px minmax(380px,1fr) 300px;gap:14px;padding:14px 16px;}
+.va-main{flex:1;min-height:0;display:grid;grid-template-columns:280px minmax(520px,1fr) 280px;gap:14px;padding:14px 16px;}
 .va-col{display:flex;flex-direction:column;gap:10px;min-height:0;}
 
 /* 面板卡片 */
@@ -257,6 +258,41 @@
 @keyframes vaSaveFlash{from{opacity:1;transform:scale(1);}to{opacity:0;transform:scale(1.04);}}
 .va-savebtn kbd{font-family:inherit;font-size:10px;font-weight:700;background:rgba(15,23,42,.08);color:#475569;border-radius:5px;padding:2px 6px;}
 .va-minorrow{display:flex;gap:8px;width:min(100%,var(--canvas-w,100%));justify-content:center;}
+.va-sam{width:min(100%,980px);box-sizing:border-box;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:16px 18px 12px;box-shadow:0 18px 44px -28px rgba(0,0,0,.55);}
+.va-modebar{width:min(100%,980px);display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;}
+.va-modebar .va-mode-label{font-size:12.5px;color:var(--txt-3);}
+.va-mode-btn{appearance:none;border:1.5px solid var(--line);background:var(--surface);color:var(--txt-2);border-radius:999px;padding:7px 16px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;}
+.va-mode-btn.on{border-color:var(--ac);background:var(--ac-soft);color:var(--txt);}
+.va-canvaswrap{width:min(100%,980px);box-sizing:border-box;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:14px 16px;box-shadow:0 18px 44px -28px rgba(0,0,0,.55);text-align:center;}
+.va-canvas-stage{display:grid;grid-template-columns:36px minmax(0,620px);justify-content:center;align-items:stretch;gap:4px;margin:0 auto;}
+.va-peri-col{display:flex;flex-direction:column;justify-content:space-between;padding:34px 0;color:var(--txt-2);}
+.va-peri-col svg,.va-peri-row svg{display:block;width:100%;height:auto;}
+.va-peri-row{display:grid;grid-template-columns:repeat(9,1fr);gap:2px;color:var(--txt-2);width:min(100%,620px);margin:0 auto;padding:2px 40px 0 76px;box-sizing:border-box;}
+.va-peri-label{font-size:11px;font-weight:700;color:var(--txt-3);text-align:center;}
+.va-canvaswrap canvas{display:block;margin:0 auto;width:100%;aspect-ratio:1;cursor:crosshair;touch-action:none;border-radius:14px;}
+@media (max-width:640px){.va-canvas-stage{grid-template-columns:38px minmax(0,1fr) 38px}.va-peri-row{padding:2px 24px 0}}
+.va-canvas-read{font-size:13px;color:var(--txt-2);margin-top:8px;}
+.va-canvas-read b{color:var(--txt);}
+.va-sam-intro{text-align:center;font-size:13px;line-height:1.7;color:var(--txt-2);margin-bottom:8px;}
+.va-sam-intro b{color:var(--txt);}
+.va-sam-row{padding:10px 0 6px;border-top:1px solid var(--line);}
+.va-sam-head{display:flex;align-items:baseline;gap:8px;margin-bottom:6px;}
+.va-sam-head b{font-size:15px;color:var(--txt);}
+.va-sam-head span{font-size:12px;color:var(--txt-3);}
+.va-sam-head em{margin-left:auto;font-style:normal;font-size:12.5px;font-weight:700;color:var(--ac);}
+.va-sam-grid{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;}
+.va-sam-btn{appearance:none;border:1.5px solid var(--line);background:transparent;border-radius:12px;padding:4px 1px 2px;cursor:pointer;color:var(--txt-2);font:inherit;}
+.va-sam-btn:hover{background:var(--surface-2);}
+.va-sam-btn.on{border-color:var(--ac);background:var(--ac-soft);color:var(--txt);}
+.va-sam-btn svg{display:block;width:100%;height:auto;max-height:108px;}
+.va-sam-score{display:block;text-align:center;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;}
+.va-sam-word{display:block;text-align:center;font-size:10px;color:var(--txt-3);min-height:14px;white-space:nowrap;}
+.va-sam-btn.on .va-sam-word{color:var(--txt);}
+@media (max-width:640px){.va-sam{padding:10px 6px 6px}.va-sam-grid{gap:1px}.va-sam-word{font-size:9px}.va-sam-head span{display:none}}
+.va-demoguide{width:min(100%,980px);box-sizing:border-box;text-align:left;font-size:12.5px;line-height:1.75;color:var(--txt-2);background:rgba(245,158,11,.10);border:1px solid #fcd34d;border-radius:var(--r-md);padding:10px 13px;}
+.va-demoguide b{color:var(--txt);}
+.va-demoguide .va-demoref{color:#92400e;font-weight:650;}
+#va-app[data-theme="dark"] .va-demoguide .va-demoref{color:#fcd34d;}
 details.va-fix{width:min(100%,var(--canvas-w,100%));font-size:11.5px;color:var(--txt-3);
   background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:0;}
 details.va-fix summary{cursor:pointer;user-select:none;padding:10px 13px;font-weight:550;list-style:none;}
@@ -477,261 +513,249 @@ select.va-mini{padding:5px 4px;}
 .va-sync b{color:var(--warn);}
 </style>
 
-<div id="va-app" data-theme="light">
-  <div class="va-decor"><i></i></div>
+<div data-page-node-id="yD1FbKgUoEHltDOSp2KZI3" data-theme="light" id="va-app">
+  <div data-page-node-id="gIGy86Z5yzf8oW1g02hFy0" class="va-decor"><i data-page-node-id="KTFJSQC7GQwBsEj5zygIFp"></i></div>
 
-  <header class="va-top">
-    <div class="va-brand">
-      <div class="va-mark">VA</div>
-      <div>
-        <h1>音乐情感标注台</h1>
-        <p>Valence 效价 × Arousal 唤醒度 · 一次点击得到两个维度</p>
+  <header data-page-node-id="N2tKoRVIcrklQrO6PLrALJ" class="va-top">
+    <div data-page-node-id="7NzEHijWbP3HRUZulsoAVS" class="va-brand">
+      <div data-page-node-id="fVsicyWhrgQ9dPxw3uTiCA" class="va-mark"><!--pnid:kM1DIcPAMG1lTFBUFsRVQp-->VA</div>
+      <div data-page-node-id="fPchDQZBIHTUXQyWJxiBp6">
+        <h1 data-page-node-id="gs0OAYwio76tqvyqouwVXh"><!--pnid:JGeO2GqFxPxkkbzZZwY1t0-->音乐情感标注台</h1>
+        <p data-page-node-id="01oI1kt4jB3QUnYrmTMc3j"><!--pnid:5vSojv0n0S23KdGafY8kEn-->SAM 小人图打分 · 效价 × 唤醒度 · 每行选一个小人（−4 到 +4）</p>
       </div>
     </div>
-    <div class="va-rail" title="标注完成度"><i id="vaRailFill"></i><b id="vaRailText">0%</b></div>
-    <div class="va-topstats" id="vaTopStats"></div>
-    <div class="va-topactions">
-      <button class="va-btn ghost" id="vaHelpBtn" type="button" title="怎么用？点开看操作手册">📖 手册</button>
-      <button class="va-btn" id="vaRecBtn" type="button">🗂 我的记录</button>
-      <button class="va-btn ghost" id="vaThemeBtn" type="button" title="切换深色 / 浅色">🌙 深色</button>
-      <button class="va-btn ghost" id="vaKeysBtn" type="button" aria-label="快捷键说明">⌨</button>
-      <button class="va-btn ghost" id="vaImpBtn" type="button" title="导入之前导出的标注 JSON，继续标注（不是添加音频）">⬆ 导入标注</button>
-      <button class="va-btn ghost" id="vaExpBtn" type="button" aria-haspopup="true">⬇ 导出</button>
-      <div class="va-menu" id="vaExpMenu">
-        <button id="vaExpCsv" type="button">📄 导出 CSV（我的记录）<small>只导当前标注人的分，一首歌一行，Excel 直接打开</small></button>
-        <button id="vaExpCsvAll" type="button">📄 导出 CSV（全部记录）<small>含其他标注人 / 改名前的记录，每人每歌一行</small></button>
-        <button id="vaExpBackup" type="button">💾 导出备份 JSON<small>换电脑 / 清浏览器数据前导出，之后可导入还原</small></button>
+    <div data-page-node-id="6a1MdEk99DZ3B77IONJgk3" class="va-rail" title="标注完成度"><i data-page-node-id="LWAmlTPbZGXVxfkMNaTVxV" id="vaRailFill"></i><b data-page-node-id="cu3v8XrHbvSQlwePsTpgVJ" id="vaRailText"><!--pnid:NwCeICgQVtkoklfw93ShLo-->0%</b></div>
+    <div data-page-node-id="N9vIbcd03R8pBSdBs7o7rk" class="va-topstats" id="vaTopStats"></div>
+    <div data-page-node-id="qoaH9TwpITSITJSXvIAqXE" class="va-topactions">
+      <button data-page-node-id="uHTwt6zrXyPZRUIFh1n5lZ" class="va-btn ghost" id="vaHelpBtn" title="怎么用？点开看操作手册" type="button"><!--pnid:pZ3QmTjaAEFlySavY6z4QN-->📖 手册</button>
+      <button data-page-node-id="XRYLK3mRyNAYAuEbZ2LJcJ" class="va-btn" id="vaRecBtn" type="button"><!--pnid:PCXHNJllo6w5BbJE5U8p3N-->🗂 我的记录</button>
+      <button data-page-node-id="mcVaMN64Wde3yWUxHdKWmJ" class="va-btn ghost" id="vaThemeBtn" title="切换深色 / 浅色" type="button"><!--pnid:YjMX92FBqfQ8MfznvWrct3-->🌙 深色</button>
+      <button data-page-node-id="IOgbtW7dYB5IJRKc6jMJI8" aria-label="快捷键说明" class="va-btn ghost" id="vaKeysBtn" type="button"><!--pnid:8GHNSEiY7uiAf7GIjKQUcp-->⌨</button>
+      <button data-page-node-id="oFiCLGhOAMfURw8ePGVcqU" class="va-btn ghost" id="vaImpBtn" title="只导入当前标注人自己的备份，他人的记录会被忽略" type="button"><!--pnid:S2XslmU5S3A1LgSPNVE6f2-->⬆ 导入我的备份</button>
+      <button data-page-node-id="jBd799P9T6IpPzEUCRmL4T" aria-haspopup="true" class="va-btn ghost" id="vaExpBtn" type="button"><!--pnid:IanOt4zIBkKRjCB03qjFWa-->⬇ 导出</button>
+      <div data-page-node-id="tlNbfw86spDNJMaZjkglCo" class="va-menu" id="vaExpMenu">
+        <button data-page-node-id="OT4fbRtyNBec6fKyeGRzgq" id="vaExpCsv" type="button"><!--pnid:fjbF2Xif5nylWMLAcr1hig-->📄 导出 CSV（我的记录）<small data-page-node-id="yXasVKVP1xGMRT3hqCNrxY"><!--pnid:ruyNWZfVRZswmX6ypQQJEm-->只导当前标注人的分，一首歌一行，Excel 直接打开</small></button>
+        <button data-page-node-id="pqJTSWtJtOr8VgIQFnKhvJ" id="vaExpBackup" type="button"><!--pnid:gjJ6XiJhWzIt1kL1gzmbbg-->💾 导出我的备份 JSON<small data-page-node-id="crEmvR7qhLFyoWO9Z36SkP"><!--pnid:NyOBPO2Igk77Edr2zJY8Ei-->只含当前标注人的记录和资料，换电脑时用</small></button>
       </div>
-      <input type="file" id="vaImpFile" accept=".json,application/json" hidden>
+      <input data-page-node-id="utLvbo152tBmVAcreAkGIt" accept=".json,application/json" hidden id="vaImpFile" type="file">
     </div>
   </header>
-  <div class="va-warn" id="vaWarn" hidden>⚠ 当前预览环境不支持本地持久化：数据仅保存在本次会话中，请及时导出；正式使用请打开完整版 HTML 文件。</div>
+  <div data-page-node-id="TI906W5X9uTk8ojkwj0oO8" class="va-warn" hidden id="vaWarn"><!--pnid:7S65FIn3H3ezOvDfeymESZ-->⚠ 当前预览环境不支持本地持久化：数据仅保存在本次会话中，请及时导出；正式使用请打开完整版 HTML 文件。</div>
 
-  <div class="va-main">
-    <!-- 曲库 -->
-    <aside class="va-col">
-      <label class="va-drop" for="vaFile">＋ 添加音频文件</label>
-      <input type="file" id="vaFile" accept="audio/*,.wav,.mp3,.ogg,.m4a,.flac,.aac,.wma,.opus" multiple hidden>
-      <button class="va-btn ghost block" id="vaDemoBtn" type="button">🧪 没有文件？生成 3 首示例音频</button>
-      <div class="va-seg" id="vaFilter" role="tablist">
-        <button type="button" class="on" data-f="all">全部</button>
-        <button type="button" data-f="todo">待标</button>
-        <button type="button" data-f="done">已标</button>
+  <div data-page-node-id="sESsSxfzK9dqdk7rb4hXMO" class="va-main">
+    <!--pnid:sXdd3q9yi0EG6ipKcqVNRi--><!-- 曲库 -->
+    <aside data-page-node-id="dHMZtyvq6klFfkHp55bp3u" class="va-col">
+      <label data-page-node-id="9e6rrg9AF3aR4zkfq213eM" class="va-drop" for="vaFile"><!--pnid:UFzVmNnQoZhYm4Itpihj87-->＋ 添加音频文件</label>
+      <input data-page-node-id="X6jbi2EMsVtvFdKiZfcVag" accept="audio/*,.wav,.mp3,.ogg,.m4a,.flac,.aac,.wma,.opus" hidden id="vaFile" multiple type="file">
+      <button data-page-node-id="p1MaQkcZ8a9nINyvXiVDqx" class="va-btn ghost block" id="vaDemoBtn" type="button" style="margin-top:8px"><!--pnid:Uqq39BTtkQEtbxMQDx0s3j-->🧪 先练一遍：3 首示范歌曲（计入样本数据）</button>
+      <div data-page-node-id="RGL9PTyuyAkUDXZqxeHeN5" class="va-seg" id="vaFilter" role="tablist">
+        <button data-page-node-id="I8VJpumVobebxbomakmpB0" class="on" data-f="all" type="button"><!--pnid:QJLwsqWxdimpF2n4313dTh-->全部</button>
+        <button data-page-node-id="4vfzTU2cW8LaRwQ9RSI0UI" data-f="todo" type="button"><!--pnid:FhvujsQO9PlPq8wXup55dc-->待标</button>
+        <button data-page-node-id="9abMXQ5bSWaYDRFG0jJi1l" data-f="done" type="button"><!--pnid:S3JpOaILPpHbvO2xsXBdOW-->已标</button>
       </div>
-      <div class="va-plhead">
-        <span>曲库 <b id="vaPlCount">0</b></span>
-        <label class="va-chk"><input type="checkbox" id="vaRand">随机发曲</label>
-        <button class="va-btn tiny ghost" id="vaShuffle" type="button">🔀 重排</button>
+      <div data-page-node-id="jbO59TbZleH0pbnwHQvVRn" class="va-plhead">
+        <span data-page-node-id="kLJa3OlazSTl9knoh4z53W"><!--pnid:W1KOH7EsNVKJuoPvB4wFJ6-->曲库 <b data-page-node-id="5U8os2BTusMKz0QFqwqSHv" id="vaPlCount"><!--pnid:BcJ8J9jBNP4pbrysFKqb8D-->0</b></span>
+        <label data-page-node-id="8ODm4PaKoIG2Wcv4VBmGNi" class="va-chk"><input data-page-node-id="7OfKkUjFt8fXA19myK9qq0" id="vaRand" type="checkbox"><!--pnid:tSTiiMNY8Xl5vCfhTKrQcl-->随机发曲</label>
+        <button data-page-node-id="wUBqKHE3XDU2CRzl4ACIVE" class="va-btn tiny ghost" id="vaShuffle" type="button"><!--pnid:UtmBqzJTXOVKNWBcMI4SIx-->🔀 重排</button>
       </div>
-      <div class="va-playlist" id="vaPlaylist"></div>
+      <div data-page-node-id="Mac0lBMrwwffpw6jiju55t" class="va-playlist" id="vaPlaylist"></div>
 
-      <div class="va-panel va-recpanel" id="vaRecPanel">
-        <h3 id="vaRecHead" title="点击折叠 / 展开：折叠后曲库列表更长">标注记录 <em id="vaRecSub">共 0 条</em><button class="va-btn tiny ghost" id="vaRecFold" type="button" style="margin-left:8px;flex:none">▾ 折叠</button></h3>
-        <div class="va-rec-tools">
-          <input id="vaRecSearch" placeholder="搜索文件名 / 国家 / 风格…">
-          <div class="va-seg" style="width:126px;flex:none" id="vaRecFilter">
-            <button type="button" class="on" data-r="mine">我的</button>
-            <button type="button" data-r="all">全部</button>
-          </div>
+      <div data-page-node-id="7gwh10PoD42Kn1tNkHaJMX" class="va-panel va-recpanel" id="vaRecPanel">
+        <h3 data-page-node-id="73hlUFoQMs16E2c4BL6Xd7" id="vaRecHead" title="点击折叠 / 展开：折叠后曲库列表更长"><!--pnid:1vJ06cgJE4AIFPatkxogJ7-->我的标注记录 <em data-page-node-id="obVpMvzL5CQMO3JwrUiiDq" id="vaRecSub"><!--pnid:a1zmdWvS3FyVq9L8CZHqOM-->共 0 条</em><button data-page-node-id="PL8lN984X5YCKS3B31F33R" class="va-btn tiny ghost" id="vaRecFold" type="button" style="margin-left:8px; flex:none"><!--pnid:eHKw7eJ6jsaGJLrloz83tf-->▾ 折叠</button></h3>
+        <div data-page-node-id="jYsODYXF1yfETxzC5bMgSZ" class="va-rec-tools">
+          <input data-page-node-id="JL430f636rIEG6auzwL2bv" id="vaRecSearch" placeholder="搜索我的记录：歌曲编号…">
         </div>
-        <div class="va-reclist" id="vaRecList"></div>
+        <div data-page-node-id="PQaz3bRw4ZBn04JmgZDEQw" class="va-reclist" id="vaRecList"></div>
       </div>
     </aside>
 
-    <!-- 打分 -->
-    <section class="va-center">
-      <div class="va-now">
-        <div class="va-nowtitle placeholder" id="vaNowTitle">导入音频后开始标注</div>
-        <div class="va-chips" id="vaNowChips"></div>
+    <!--pnid:cJhUjTQBoMiSLlryyaMgBn--><!-- 打分 -->
+    <section data-page-node-id="ER9t8dPwKbePWVBfG3XD9k" class="va-center">
+      <div data-page-node-id="7uagwiFeEXe1TWFSSnQLMb" class="va-now">
+        <div data-page-node-id="1QeyF2xAxkVE1xRFsz4Lf5" class="va-nowtitle placeholder" id="vaNowTitle"><!--pnid:Zhdd5Mxn4Hvf7v5MRuv7L3-->导入音频后开始标注</div>
+        <div data-page-node-id="cFHRU5Pb9fTXCK7rN6a0o0" class="va-chips" id="vaNowChips"></div>
+      </div>
+      <div data-page-node-id="060hMJDoTSHhvi26ILG1oi" class="va-demoguide" hidden id="vaDemoGuide"></div>
+
+      <div data-page-node-id="lmVxbG9xCRERh7tP4tOxuw" aria-label="打分方式切换" class="va-modebar" role="group">
+        <span data-page-node-id="U0t2JvRMzgrW9pwqAa4xFT" class="va-mode-label"><!--pnid:B2d298lX7jrhRTpEmWdxpZ-->打分方式（和老师确认后正式采集请固定一种）：</span>
+        <button data-page-node-id="NKDbldM6s73VMj0iamdKXP" class="va-mode-btn" id="vaModeSam" type="button"><!--pnid:NYnEOT8odyq5vzBhiGIHv8-->🧍 SAM 小人图（两行）</button>
+        <button data-page-node-id="vSTx5JqmNULgoO5AlfhEUT" class="va-mode-btn" id="vaModeCanvas" type="button"><!--pnid:MZmmCDzjmXJnvceuBL8MfA-->🎯 二维画布（点位置）</button>
+      </div>
+      <div data-page-node-id="w5pHNvqUTvO7CvQNbIoiJw" aria-label="SAM 小人图打分：第一行效价，第二行唤醒度，每行从负四到正四选一个小人" class="va-sam" id="vaSam"></div>
+      <div data-page-node-id="ErPnS8rCkFFhPt04ZY7eiy" class="va-canvaswrap" hidden id="vaCanvasWrap">
+        <div data-page-node-id="ksV5byKlQliGX87VbmpURs" class="va-sam-intro"><!--pnid:AKWtGCf8s52Y8nG8aiIH6W-->在图上<b data-page-node-id="8KgwWJbdyZPyXd8T4yXdq0"><!--pnid:nf84VZi53IScTcJMcIA6Bz-->点一下</b><!--pnid:RsCatQIS6VW1DnYcKMkYGD-->：左右是<b data-page-node-id="A8hxGdoAIsua0x6HdUEBsB"><!--pnid:LbSjc3EF8zMSsrVUCR2scs-->效价</b><!--pnid:4wbKbp9IHuQDrwWZ9EDbam-->（左难受 −4，右开心 +4），上下是<b data-page-node-id="cMrlJpsf5bI3rnQMgHe0ZI"><!--pnid:EY8jgdZkv3xH4EO3Xv9v2m-->唤醒度</b><!--pnid:1brLIJmPyuhlwvsCbIgJT8-->（上激动 +4，下平静 −4），中间 0 = 没什么感觉。</div>
+        <div data-page-node-id="OR4tjlvE5EZ9ZjQjfDYyFi" class="va-canvas-stage">
+          <div data-page-node-id="LlCv9d8YJNRl8eOrh0u3a0" aria-hidden="true" class="va-peri-col" id="vaPeriLeft"></div>
+          <canvas data-page-node-id="oWIVrvtUQWHjZaVPrDfv2O" aria-label="二维情感画布：横轴效价负四到正四，纵轴唤醒度负四到正四，点击打分" id="vaCanvas2"></canvas>
+        </div>
+        <div data-page-node-id="JbXgACJ1aifArJlkaVoAbQ" aria-hidden="true" class="va-peri-row" id="vaPeriBottom"></div>
+        <div data-page-node-id="7Oc8sWzi0iYWViFhf94jEE" class="va-peri-label"><!--pnid:ePNBk8jPJtQ1lRN18BPS36-->下边小脸 = 效价（难受 → 开心）　·　左边小人 = 唤醒度（下平静 → 上激动）</div>
+        <div data-page-node-id="ECTCGP6AKc2ERTILbpS0Jf" class="va-canvas-read" id="vaCanvasRead"><!--pnid:OYjVSwbDmC3uOeJHbEXVYH-->还没点：点一下图上任意位置打分</div>
       </div>
 
-      <div class="va-vaspace">
-        <canvas id="vaCanvas" aria-label="VA 二维情感空间：横轴效价（左消极右积极），纵轴唤醒度（上激动下平静），点击或拖动打分"></canvas>
+      <div data-page-node-id="qEgnzbEl7oYKMfQJ2oUdpi" class="va-likert" id="vaLikert"></div>
+
+      <button data-page-node-id="L9jqHOafPogg60BdrGs8us" class="va-savebtn" disabled id="vaSave" type="button"><!--pnid:4wH2qmtdr3rjLTBS7rAY9z-->保存并下一条 <kbd data-page-node-id="Ik04RHKvYwGYPggX2lFjsy"><!--pnid:Z4tlHqCzCMtTUFCEzDFLTK-->S</kbd></button>
+      <div data-page-node-id="q95hmBGOiB29oYVg8nlIUW" class="va-minorrow">
+        <button data-page-node-id="ytfAPWRSBnZXmuJDyeJxv2" class="va-btn tiny ghost" id="vaClearAnchor" type="button"><!--pnid:gr1h84KuWJu6EjB3K1Hi8F-->清除打分</button>
+        <button data-page-node-id="8McezRokpvLBWd6W0LZNNq" class="va-btn tiny ghost" id="vaSkip" type="button"><!--pnid:1MCpsyp3ks5XYmqUthTAYD-->跳过此曲</button>
+        <button data-page-node-id="Tqe9jAHks6SKBkZSUhaIGi" class="va-btn tiny ghost" hidden id="vaCancelEdit" type="button"><!--pnid:A3m4VhWQEKgUtPjCWiAARs-->放弃修改</button>
       </div>
 
-      <div class="va-likert" id="vaLikert"></div>
-
-      <button class="va-savebtn" id="vaSave" type="button" disabled>保存并下一条 <kbd>S</kbd></button>
-      <div class="va-minorrow">
-        <button class="va-btn tiny ghost" id="vaClearAnchor" type="button">清除打分</button>
-        <button class="va-btn tiny ghost" id="vaSkip" type="button">跳过此曲</button>
-        <button class="va-btn tiny ghost" id="vaCancelEdit" type="button" hidden>放弃修改</button>
-      </div>
-
-      <details class="va-fix">
-        <summary>⚙ 命名没识别对？手动修正当前曲目信息（会写进标注记录）</summary>
-        <div class="va-fixgrid">
-          <input id="vaFCountry" placeholder="国家/地区">
-          <input id="vaFStyle" placeholder="风格">
-          <input id="vaFTrack" placeholder="曲目#">
-          <input id="vaFSeg" placeholder="片段#">
-          <input id="vaFLyric" placeholder="歌词段#">
-          <select id="vaFSource"><option value="">来源未知</option><option>AI生成</option><option>真人</option></select>
+      <details data-page-node-id="UEVpzmb4KEptarUWb4kpNL" class="va-fix" id="vaFix">
+        <summary data-page-node-id="cRuourIMtg9ZW1mWQftUie"><!--pnid:emaa7n2xHGvOCjR7fCUwz1-->⚙ 命名没识别对？手动修正当前曲目信息（会写进标注记录）</summary>
+        <div data-page-node-id="lw2CI5AVfkWURRJPWMdo9i" class="va-fixgrid">
+          <input data-page-node-id="Lff63vjU7RXwaQRTPEw66h" id="vaFCountry" placeholder="国家/地区">
+          <input data-page-node-id="zcT7C7N51ZysskDLU630Iv" id="vaFStyle" placeholder="风格">
+          <input data-page-node-id="k8FAW5lzw3EYdlgaG8aSuS" id="vaFTrack" placeholder="曲目#">
+          <input data-page-node-id="vP5yApy2G5EWwRyBZuSJKJ" id="vaFSeg" placeholder="片段#">
+          <input data-page-node-id="6BUd6bAcNs4eVT8LzAl3Fb" id="vaFLyric" placeholder="歌词段#">
+          <select data-page-node-id="x1iZH92VNtYacA8XlgoHPb" id="vaFSource"><option data-page-node-id="wysjvRATLJiuJ6HS0oENoZ" value><!--pnid:32xg2foqIHhVbbPtned7eF-->来源未知</option><option data-page-node-id="cMIQRxnQ2wH55xO7UzjfZS"><!--pnid:rOHPGItyXBkeDLaNlOaspD-->AI生成</option><option data-page-node-id="NIrF9V4NfWNbLJ9Pf2wJrR"><!--pnid:jNVOAQJwAr5ZNDZnRL4SNk-->真人</option></select>
         </div>
       </details>
     </section>
 
-    <!-- 信息 / 数据 -->
-    <aside class="va-col va-col-scroll">
-      <div class="va-panel">
-        <h3>标注人 <em id="vaWhoTag"></em></h3>
-        <div class="va-pad">
-          <label class="va-field"><span>姓名（用于区分不同标注人）</span><input id="vaPName" placeholder="如：张三"></label>
-          <div class="va-row2">
-            <label class="va-field"><span>年龄</span><input id="vaPAge" inputmode="numeric" placeholder="—"></label>
-            <label class="va-field"><span>性别</span><select id="vaPGender"><option value="">未填</option><option>男</option><option>女</option><option>其他</option><option>保密</option></select></label>
+    <!--pnid:A9fCDQJqSXwVVlu9RuXior--><!-- 信息 / 数据 -->
+    <aside data-page-node-id="lpN5ynUj2R5gXx2jSSEwGB" class="va-col va-col-scroll">
+      <div data-page-node-id="LFzLErhzA7P5j39hpgrdHm" class="va-panel">
+        <h3 data-page-node-id="0mYmY5biT1MP5O92PKQQ1K"><!--pnid:2Fc5vsK9rqGwr77uBS6pEn-->标注人 <em data-page-node-id="pq6mz6TXx1g8hOa7h62Bbt" id="vaWhoTag"></em></h3>
+        <div data-page-node-id="yIdSFBYEdwGekJOFPQrY5V" class="va-pad">
+          <label data-page-node-id="ANQnNelFV36PNBTQ9BpNg4" class="va-field"><span data-page-node-id="ps50UyO1qw3qXDUu4oZ1Rw"><!--pnid:Jick9UQWfZhNs0UPZPMyfe-->姓名（用于区分不同标注人）</span><input data-page-node-id="CUXb7p4a46TQa20aVW8aWl" id="vaPName" placeholder="如：张三"></label>
+          <div data-page-node-id="zDDbwcPvPjyazFIXBTfJxZ" class="va-row2">
+            <label data-page-node-id="ANnwdyi8ZBmjtCmgtU552C" class="va-field"><span data-page-node-id="H73oeRIlzdvLc29U2BPdGT"><!--pnid:By9xCLGyn3S05bLXvvqEQ5-->年龄</span><input data-page-node-id="oIHooL7TaBVFWptrT1z7aQ" id="vaPAge" inputmode="numeric" placeholder="—"></label>
+            <label data-page-node-id="JnAwN8IExNz1WdxbglcSlq" class="va-field"><span data-page-node-id="xCf3mV1LPNDbNeb4qm0139"><!--pnid:Uq1VCxCG8Mdexnj6ZUfdqR-->性别</span><select data-page-node-id="aKmYthnHwl0cNwH5LVqQr0" id="vaPGender"><option data-page-node-id="hLNmaigHW8barVI2CXVRqT" value><!--pnid:zS4dIOFwQiGaRFO7U3tBZI-->未填</option><option data-page-node-id="S7GthVTUGy3yLDfUazPFA2"><!--pnid:XhxfPrWYmGFHcEU1507B6b-->男</option><option data-page-node-id="zoWn0KJAGZverI5gf9hxy6"><!--pnid:d3vZHZI7yf08vRcax9IUWp-->女</option><option data-page-node-id="Zxw30VdYvjoKG0DkQNCk8B"><!--pnid:u1yT9fAU4oRdsYIUOvcy55-->其他</option><option data-page-node-id="ISrqJtIOGDwP9R053P9yiO"><!--pnid:zRxTgS4nG05ZNN5irozlgZ-->保密</option></select></label>
           </div>
-          <label class="va-field"><span>家乡</span><input id="vaPHome" placeholder="如：湖南长沙"></label>
-          <label class="va-field"><span>MBTI</span><input id="vaPMbti" placeholder="如 INTJ" style="text-transform:uppercase"></label>
-          <div class="va-row2">
-            <label class="va-field"><span>乐器学习</span><select id="vaPInst"><option value="">未填</option><option>没学过</option><option>1年以内</option><option>1-3年</option><option>3-5年</option><option>5年以上</option></select></label>
-            <label class="va-field"><span>每天听歌</span><select id="vaPListen"><option value="">未填</option><option>几乎不听</option><option>0.5小时内</option><option>0.5-2小时</option><option>2小时以上</option></select></label>
+          <label data-page-node-id="6FilYdmpQIvw8N5evRgxa0" class="va-field"><span data-page-node-id="GQSqqWcVcXm508hwrA34IZ"><!--pnid:0fINiQshm6w5TUj3pGJTWF-->家乡</span><input data-page-node-id="72xBKcpRSo7icbGaxWmpMW" id="vaPHome" placeholder="如：湖南长沙"></label>
+          <label data-page-node-id="ME0qAVLwXBk7pUrhYeqfTx" class="va-field"><span data-page-node-id="EG0JWgIgJAH3ksogj45xg6"><!--pnid:xVobipep1mikg6sUlIXqhm-->MBTI</span><input data-page-node-id="KQN290XaShOtTLFuAI2bXu" id="vaPMbti" placeholder="如 INTJ" style="text-transform:uppercase"></label>
+          <div data-page-node-id="oO12sRJyrsWF2cGjvik2x6" class="va-row2">
+            <label data-page-node-id="LoDBR7kAehkp2JFvZ213Hk" class="va-field"><span data-page-node-id="tak1e6XyrWrSn2wXMtEFfU"><!--pnid:8bi36Y1pukkn3dCMQSMvMU-->乐器学习</span><select data-page-node-id="5iVRQXolXVwefNrrTtJ8SV" id="vaPInst"><option data-page-node-id="WBq0oU3WKhW77YENO3BXBZ" value><!--pnid:WhfabqdXoTGrzwLVyfiN8h-->未填</option><option data-page-node-id="5HncwP8cePosM6oz3O0hzo"><!--pnid:T8jt7ay1uo2XLR3AmZH2QB-->没学过</option><option data-page-node-id="ix1fbR3KSDAEItGOW5OWxU"><!--pnid:Ztjn7XJp3idsWHs27SRIgb-->1年以内</option><option data-page-node-id="eAaHaRif1ExO2X5qElMt5c"><!--pnid:9cBTXYXVuH7txki02C9NJX-->1-3年</option><option data-page-node-id="ik4VrT3UYWm2MbtraUnazp"><!--pnid:wu8zrX3cO03ii0O1vasKIF-->3-5年</option><option data-page-node-id="cfGLpIRDtvQFVnKrRJ2JRe"><!--pnid:QUZsFDh3yCt9XfHrZDpRta-->5年以上</option></select></label>
+            <label data-page-node-id="EYXyFrZ74qYvH4UsBDkmvM" class="va-field"><span data-page-node-id="DCa6ICrRS6MGq1BzeoSxor"><!--pnid:VdmPFCKnpudKwBNuOwZ3er-->每天听歌</span><select data-page-node-id="eQnFS3X1DivCU6T8bORg9D" id="vaPListen"><option data-page-node-id="mIBdRkSqpGeKlzYjLCIpqQ" value><!--pnid:Q1bJIWHJNxZfuWqsmOwrGL-->未填</option><option data-page-node-id="TvtfBHo3jATyAbT48t1p36"><!--pnid:88RL4b5qeNIIJy8gy30z68-->几乎不听</option><option data-page-node-id="LciQHEtEgdvRcO3MyLqNTK"><!--pnid:IPhyWfpMVQy9VmFsrdJ5sU-->0.5小时内</option><option data-page-node-id="D5yxvsHWr9CxbPoykyHDZx"><!--pnid:gREouJeFRfAIS1TSkKAVsC-->0.5-2小时</option><option data-page-node-id="XC8XF8Q4kKOlfvHLBLQb4N"><!--pnid:i4moojPDQdnMQig2QryKLS-->2小时以上</option></select></label>
           </div>
-          <a id="vaMbtiLink" class="va-mbtilink" href="https://www.16personalities.com/ch/%E4%BA%BA%E6%A0%BC%E6%B5%8B%E8%AF%95" target="_blank" rel="noopener">✏ 没填？做 MBTI 测试 ↗</a>
-          <label class="va-field"><span>喜欢的音乐风格（可多选）</span></label>
-          <div class="va-stylepick" id="vaPStyles"></div>
+          <a data-page-node-id="kOqzQfgsxEvA5Gi3pkobnC" class="va-mbtilink" href="https://www.16personalities.com/ch/%E4%BA%BA%E6%A0%BC%E6%B5%8B%E8%AF%95" id="vaMbtiLink" rel="noopener" target="_blank"><!--pnid:CjtbjAHFWhSE6nh3DMyyZ6-->✏ 没填？做 MBTI 测试 ↗</a>
+          <label data-page-node-id="N0trMYT8EvpvYxv6aOaWXn" class="va-field"><span data-page-node-id="l6mjJHtCMph5p5LOndZjpB"><!--pnid:219ReoHw3BjNnnUEW5xRAR-->喜欢的音乐风格（可多选）</span></label>
+          <div data-page-node-id="2RGJ9UrfG1ewwJh1jZj1Vd" class="va-stylepick" id="vaPStyles"></div>
         </div>
       </div>
 
-      <div class="va-panel">
-        <h3>心理压力 <em id="vaStressTag">未填写</em></h3>
-        <div class="va-pad">
-          <label class="va-field"><span>最近一个月整体压力（自己判断）</span>
-            <select id="vaStressSelf">
-              <option value="">未填</option><option>没有压力</option><option>压力较轻</option><option>压力中等</option><option>压力较重</option><option>压力很大</option><option>不知道</option>
+      <div data-page-node-id="VVcApqaAKJnIRVtSvGGy8x" class="va-panel">
+        <h3 data-page-node-id="26mQoT6EPRPOm4hu3r0Mnr"><!--pnid:BqPYOUk7bqHs58CNQK32Zi-->心理压力 <em data-page-node-id="8oI6uLqLm7BgyZ2skPCvVa" id="vaStressTag"><!--pnid:MUvp82tQzF5dWbrLFXwwTl-->未填写</em></h3>
+        <div data-page-node-id="rVX95f4t4ugBlcJSoqzAYR" class="va-pad">
+          <label data-page-node-id="wBVgzGengWMGYR1ntnm7nE" class="va-field"><span data-page-node-id="rSsQVz3XOENnX8cu0OhDjf"><!--pnid:U4UiyQJszYroe4fqWfvnyz-->最近一个月整体压力（自己判断）</span>
+            <select data-page-node-id="NxlhHwtBM9SMl6huKySP3x" id="vaStressSelf">
+              <option data-page-node-id="p51fyvEenrt55dpcg17oo6" value><!--pnid:S8IbAI3iNa2kxQ57dkNDZU-->未填</option><option data-page-node-id="fhb9VVCZexLf42yaztQ4qv"><!--pnid:illDB3YRMx7rGEDWUYswda-->没有压力</option><option data-page-node-id="lkVXY1eQS6jjUxJ6G1Mtn1"><!--pnid:dwDy3tq57pctyZryIUAn98-->压力较轻</option><option data-page-node-id="yg0OLPfNC9eFL1XPfmRCPV"><!--pnid:bkMXqc5USF2RHkLitQ22x0-->压力中等</option><option data-page-node-id="4qy5beopj1RgyvZ2S9Gpxe"><!--pnid:Kne0L34600ykdkYS0ZzPmQ-->压力较重</option><option data-page-node-id="RWuNRrNv49a2Rb6f4Laik6"><!--pnid:wP5BTUNzlTrZhPmE3IJROF-->压力很大</option><option data-page-node-id="cE1OruGekXeAcDXOR7vHiC"><!--pnid:l2m4u0pmWsS1VXUnArOTBg-->不知道</option>
             </select></label>
-          <label class="va-field"><span>压力来源（可多选）</span></label>
-          <div class="va-stylepick" id="vaStressSrc"></div>
-          <label class="va-field" style="margin-top:9px"><span>简单描述（可选）</span><input id="vaStressNote" placeholder="如：期末备考、家里的事、项目赶工…"></label>
-          <a id="vaStressTestLink" class="va-mbtilink" href="#">📝 不确定？花 2 分钟做 10 题压力自测（PSS-10）</a>
-          <div id="vaStressSummary"></div>
+          <label data-page-node-id="M6KAjMBSNTlSPIca7RKTY1" class="va-field"><span data-page-node-id="Te8lcsDO3HpdA700P9zvtv"><!--pnid:RHKJivuR6i2zqNNtdpwodX-->压力来源（可多选）</span></label>
+          <div data-page-node-id="lQ5jfwLex2A79LF2D9mgjp" class="va-stylepick" id="vaStressSrc"></div>
+          <label data-page-node-id="0rlDiSl9ZKvr3EDNHqYrx6" class="va-field" style="margin-top:9px"><span data-page-node-id="PyKqoIxaE9Ll87J8Hwr1qe"><!--pnid:1XQ5PuyeDGOuDCnsHZiOMz-->简单描述（可选）</span><input data-page-node-id="ln5BGCIiulNJSOMrUstWhG" id="vaStressNote" placeholder="如：期末备考、家里的事、项目赶工…"></label>
+          <a data-page-node-id="7ciP2SZev03Y6bAh2ceKKN" class="va-mbtilink" href="#" id="vaStressTestLink"><!--pnid:bknep6MYphjKC2d8q0G1mM-->📝 不确定？花 2 分钟做 10 题压力自测（PSS-10）</a>
+          <div data-page-node-id="BSuvKn2WolMvs83ufLqqK8" id="vaStressSummary"></div>
         </div>
       </div>
 
-      <div class="va-panel">
-        <h3>进度</h3>
-        <div class="va-pad">
-          <div class="va-statgrid" id="vaStats"></div>
-          <p class="va-note">🛡 盲标：不显示他人分数。同一音频可由多人重复标注，每条记录独立保存、互不覆盖。<br>💾 每打一条分即刻保存到本机，软件卡了 / 闪退不丢数据；换电脑或清理浏览器数据前，请先在右上角「导出」备份 CSV。</p>
-          <div class="va-safety" id="vaSafety"></div>
+      <div data-page-node-id="2eA5XsqVsWBiQeYMQY2BBb" class="va-panel">
+        <h3 data-page-node-id="UuIzEiWOrZs6LOVlaTUbPG"><!--pnid:rXBmUXvdU1Re1dNVQm5iAV-->进度</h3>
+        <div data-page-node-id="ShgtLP671X9lNqa9Etmr3k" class="va-pad">
+          <div data-page-node-id="TsgKzbeXjK9NZQFp9a3aGA" class="va-statgrid" id="vaStats"></div>
+          <p data-page-node-id="UQiEJH8cbjJMJeGjZGOfQT" class="va-note"><!--pnid:f0KB5rycBP2GaggIEusPas-->🛡 数据隔离：这里只显示当前标注人自己的记录、进度和导出；看不到也删不了别人的数据。姓名是区分身份的唯一依据，请勿共用或冒用姓名。<br data-page-node-id="w6l778Vd1fEFJVJkOlFUFG"><!--pnid:DGz2jFQAeX7DO8sUeaxInU-->💾 每打一条分即刻保存到本机；换电脑或清理浏览器数据前，请导出自己的 CSV / 备份 JSON。</p>
+          <div data-page-node-id="xIHVf2pTpD8tgDPsaV1WWt" class="va-safety" id="vaSafety"></div>
         </div>
       </div>
 
-      <div class="va-panel">
-        <h3>数据</h3>
-        <div class="va-pad">
-          <div class="va-grid2">
-            <button class="va-btn" id="vaOpenRec" type="button">查看记录</button>
-            <button class="va-btn" id="vaUndo" type="button">撤销上一条</button>
-            <button class="va-btn" id="vaImpBtn2" type="button">导入标注 JSON</button>
-            <button class="va-btn" id="vaExpBackup2" type="button">完整备份</button>
+      <div data-page-node-id="G4bppWlNUzicdu0thp4GtE" class="va-panel">
+        <h3 data-page-node-id="vGcmOZ5vQziATrUe3e5D6E"><!--pnid:5s4Y9dalSUTyPIUrjQkpcK-->数据</h3>
+        <div data-page-node-id="LLSAnAbvkc773CJWjeSl8x" class="va-pad">
+          <div data-page-node-id="zTj4DmTaBJfUskKgAvBgEh" class="va-grid2">
+            <button data-page-node-id="1Vz7ELhg4yOY28uL3HEhzc" class="va-btn" id="vaOpenRec" type="button"><!--pnid:M8CfMEFz8VgCeotbahsr1d-->查看我的记录</button>
+            <button data-page-node-id="E0x49k5uLWJHoeTg9GKvoS" class="va-btn" id="vaExpCsv2" type="button"><!--pnid:wkQvzQ3GVWTItdBryIlp3S-->导出我的 CSV</button>
+            <button data-page-node-id="d5JErRvYjnIyRlDvz8k3wM" class="va-btn" id="vaImpBtn2" type="button"><!--pnid:nR6Rz2IvRjqgYJEsLdfOoh-->导入我的备份</button>
+            <button data-page-node-id="gRstu7HzxajeHN5GaDC2vN" class="va-btn" id="vaExpBackup2" type="button"><!--pnid:Bmp133DBqzyGDKO7xiGxF9-->我的备份 JSON</button>
           </div>
-          <details class="va-fix" style="width:100%;margin-top:8px">
-            <summary>⚙ 流程控制 · 后端接口 · 曲库缓存</summary>
-            <div style="padding-top:9px">
-              <label class="va-field"><span>最少听满才能保存</span>
-                <select id="vaStrict" class="va-mini">
-                  <option value="0">不限制</option>
-                  <option value="0.3">30%</option>
-                  <option value="0.5">50%</option>
-                  <option value="0.8">80%（推荐）</option>
-                  <option value="1">必须完整听完一遍</option>
-                </select></label>
-              <label class="va-field"><span>后端接收地址（留空=仅本地）</span><input id="vaApiUrl" class="va-mini" placeholder="https://your-server/api/records"></label>
-              <label class="va-chk" style="margin:6px 0"><input type="checkbox" id="vaRemember" checked>记住曲库（刷新不丢音频）</label>
-              <div class="va-grid2">
-                <button class="va-btn tiny" id="vaSyncBtn" type="button">☁ 重试同步</button>
-                <button class="va-btn tiny ghost" id="vaLibClear" type="button">🗑 清除缓存音频</button>
-              </div>
-              <div class="va-sync" id="vaSyncState"></div>
-            </div>
-          </details>
-          <div style="margin-top:7px"><button class="va-btn bad block" id="vaClear" type="button">清空全部标注数据</button></div>
         </div>
       </div>
     </aside>
   </div>
 
-  <!-- 播放条 -->
-  <div class="va-bottom">
-    <div class="va-ctls">
-      <button class="va-ctl" id="vaPrev" type="button" aria-label="上一首 (P)">⏮</button>
-      <button class="va-ctl main" id="vaPlay" type="button" aria-label="播放 / 暂停（空格）">▶</button>
-      <button class="va-ctl" id="vaReplay" type="button" aria-label="重播本曲">↻</button>
-      <button class="va-ctl" id="vaNext" type="button" aria-label="下一首 (N)">⏭</button>
+  <!--pnid:7xMpBP8YCCKL4Ui5m04mK7--><!-- 播放条 -->
+  <div data-page-node-id="KS5ruB3VPQSM2myD4rIQET" class="va-bottom">
+    <div data-page-node-id="Zs7Hfdz2dBI9gzioQduBFa" class="va-ctls">
+      <button data-page-node-id="dWpoavPQq9CJe76ZOqXovJ" aria-label="上一首 (P)" class="va-ctl" id="vaPrev" type="button"><!--pnid:RfdErQvpW5anknlTc6V39B-->⏮</button>
+      <button data-page-node-id="EwG5m4CpMSRGo2BCdDT0yT" aria-label="播放 / 暂停（空格）" class="va-ctl main" id="vaPlay" type="button"><!--pnid:R9lfxTjNnewlJEfQ7XTNyb-->▶</button>
+      <button data-page-node-id="uGftMOcNYr4kbovgajRbsG" aria-label="重播本曲" class="va-ctl" id="vaReplay" type="button"><!--pnid:MaU3v2gnMwnK1RinINPFCG-->↻</button>
+      <button data-page-node-id="Nja2YIU8D850FfJj1Z0OrR" aria-label="下一首 (N)" class="va-ctl" id="vaNext" type="button"><!--pnid:EF5zjZg0a4W5buQcfzsrxh-->⏭</button>
     </div>
-    <div class="va-progwrap">
-      <span class="va-time" id="vaTcur">0:00</span>
-      <input type="range" id="vaProg" min="0" max="1000" value="0" aria-label="播放进度">
-      <span class="va-time" id="vaTdur">0:00</span>
+    <div data-page-node-id="qaUPhDPPFP3d7MWalLzsF2" class="va-progwrap">
+      <span data-page-node-id="FKmfpWxmaxxCelt0dgLwjD" class="va-time" id="vaTcur"><!--pnid:Xc9aRmeEdL4BLFuUpMZuX3-->0:00</span>
+      <input data-page-node-id="lgGWjcOs99ZvHfzfUB4E8V" aria-label="播放进度" id="vaProg" max="1000" min="0" type="range" value="0">
+      <span data-page-node-id="Lh8eScPawe2uvunnfvx5aD" class="va-time" id="vaTdur"><!--pnid:6XO6IdMT0m7V5xgL5glgsf-->0:00</span>
     </div>
-    <div class="va-vol">🔊 <input type="range" id="vaVol" min="0" max="100" value="90" aria-label="音量"></div>
-    <div class="va-foot" id="vaFootStats"></div>
+    <div data-page-node-id="tslKjZJzLvhBhCUMAFJHgL" class="va-vol"><!--pnid:9GpQC1rfyHj1EFY4VU553n-->🔊 <input data-page-node-id="JWvwti7e3gFAmvtPBiHXBo" aria-label="音量" id="vaVol" max="100" min="0" type="range" value="90"></div>
+    <div data-page-node-id="jdvipvYHbWbzdD7hwWSvUo" class="va-foot" id="vaFootStats"></div>
   </div>
 
-  <!-- 操作手册弹窗 -->
-  <div class="va-modal" id="vaHelp">
-    <div class="va-modal-card" style="width:min(660px,100%)">
-      <header><h2>📖 操作手册</h2><button class="va-btn tiny ghost" id="vaHelpClose" type="button">✕</button></header>
-      <div class="va-help">
-        <h4><span class="va-num">1</span>导入音频</h4>
-        点左上「＋ 添加音频文件」或直接把文件拖进窗口（可多选）。文件名按 <code>国家_风格_曲目_片段_歌词段_来源</code> 命名会自动识别（如 <code>cn_pop_01_02_01_ai</code>）；识别不对就用画布下方「⚙ 手动修正」改，会写进标注记录。曲库条目右上角 <code>✕</code> 可把单曲移出曲库（不动电脑文件、不删已存分数）。
-        <h4><span class="va-num">2</span>听歌与打分</h4>
-        每首至少听满 <b>80%</b> 才能保存，进度看标题下「🎧 已听 X%」。在中间画布上点一下情感位置：<b>横轴</b>左消极 → 右积极，<b>纵轴</b>上激动 → 下平静；可按住拖动，也可用方向键微调。点「保存并下一条」或按 <code>S</code>，保存后自动跳到曲库里<b>下一首未标的歌（从上到下顺序）</b>；想随机跳就勾选左上「随机发曲」。
-        <h4><span class="va-num">3</span>改分与防误触</h4>
+  <!--pnid:Pd0jTtyUlSXxXhwdMRN4nO--><!-- 操作手册弹窗 -->
+  <div data-page-node-id="Rc2NB28CwOJMLc6x5nz40Q" class="va-modal" id="vaHelp">
+    <div data-page-node-id="AXfNSs2EgZCjV7DnRH1luE" class="va-modal-card" style="width:min(660px,100%)">
+      <header data-page-node-id="4De4A9g3FML6PreUDLzJd5"><h2 data-page-node-id="52mLenCDTa7HT0Uqw7WO03"><!--pnid:sUgdj0ETADGoklUNT6p0S5-->📖 操作手册</h2><button data-page-node-id="QBXAM7lWpuIhoSmZpECu8J" class="va-btn tiny ghost" id="vaHelpClose" type="button"><!--pnid:nnRNYOOpdhe2OMebJtWUGf-->✕</button></header>
+      <div data-page-node-id="hY90sqD8r1Xlq8KwFd0aBk" class="va-help">
+        <h4 data-page-node-id="sByjmr1Gm8OJ6dswN1BgUI"><span data-page-node-id="uWu61GG12pIP00lJIRuxOE" class="va-num"><!--pnid:rm9f8fKJlniU22OQzznTEi-->1</span><!--pnid:Q9jPcgM2S6TbVUbDMbbKGR-->导入音频</h4><!--pnid:M6aEkzpE8zb3JFkiP4tkAs-->
+        点左上「＋ 添加音频文件」或直接把文件拖进窗口（可多选）。文件名按 <code data-page-node-id="AjP5RNn1BKzDuPRIkXX9G0" data-pnid-children="Jje060gbWlvpe5QlzjHPcx">国家_风格_曲目_片段_歌词段_来源</code><!--pnid:F53JMg8veROISGD9PRyxEr--> 命名会自动识别（如 <code data-page-node-id="00eJVeBMdWSxCfgGPN90ez" data-pnid-children="aTvv8wdpPwnRyFYvMeHJon">cn_pop_01_02_01_ai</code><!--pnid:2vyEI5wXjP2YsKK23EKqGS-->）；识别不对就用打分区下方「⚙ 手动修正」改，只会写进你自己的标注记录，不影响其他标注人。
+        <h4 data-page-node-id="cK0CbO6hc7AUa149OUX8ba"><span data-page-node-id="KILAH81M9uQp0uUpd2KXxf" class="va-num"><!--pnid:UU3FGJDjO0oKRkpJBU1LOg-->2</span><!--pnid:kMUzNxFnUttHBsUzlIZxaT-->听歌与打分</h4><!--pnid:iG6kPl7SZFqpcLA5jTZQ7K-->
+        每首至少听满 <b data-page-node-id="OOWNblc3gF4dK0XO18lMwv"><!--pnid:AV2JL44km7jIFtjU0mE05i-->80%</b><!--pnid:Syeyjnd4R2OurEqAhLmr2h--> 才能保存，进度看标题下「🎧 已听 X%」。中间是 SAM 小人图，每行选一个小人：<b data-page-node-id="HUOl8rsGDOn3ur2U5KMZA2"><!--pnid:y9BMKLA07yhAXeGrfNfolB-->第一行效价</b><!--pnid:xt8bbGQUIxvRm7ebYFgWfi-->看开心还是难过，左边 −4 很难受、中间 0 中性、右边 +4 很开心；<b data-page-node-id="jjhqPrGF5r6fde5gQlmG83"><!--pnid:1xxmRlgpTGkixspCTjZtim-->第二行唤醒度</b><!--pnid:p2TzORLSyx7akTBGmKlvn9-->看平静还是激动，左边 −4 很平静、中间 0 中性、右边 +4 很激动（小人肚子里的星星越大越激动）。也可以在打分区上方切换到「二维画布」点位置打分，两种方式分数都是 −4～+4，正式采集请固定一种不要混用。两行都选好后点「保存并下一条」或按 <code data-page-node-id="TXQDQ3lKXVP5N1VVqlmimj" data-pnid-children="KfIhytNCZvWHwsID6GMUwX">S</code><!--pnid:AZ4iMshiVYbqT0bixa2oWn-->，保存后自动跳到曲库里<b data-page-node-id="ArDemaTNH996UkZPuI645e"><!--pnid:UvNscSjkHW63ndm8QBe9U1-->下一首未标的歌（从上到下顺序）</b><!--pnid:gyVG50Kcs6afAllvnm6dIf-->；想随机跳就勾选左上「随机发曲」。
+        <h4 data-page-node-id="zm3luTgmQo7wR5C03xf8ZZ"><span data-page-node-id="bmusU90s310jEi7Q4wSPos" class="va-num"><!--pnid:gAH4xUlyq3apS5dUSp96kK-->3</span><!--pnid:cxMcGxBFnAGlnMd6Edy60w-->改分与防误触</h4><!--pnid:UqipJBBsCF0ZGG5TKitYij-->
         已打分的歌再进入会先询问；在打分区再次点击会弹「是否更新评分」，点取消就保持原分。同一首歌永远只保留最新一条，不会出现重复记录。
-        <h4><span class="va-num">4</span>填标注人资料</h4>
-        右侧「标注人」面板：姓名、年龄、性别、家乡、MBTI、乐器学习、每天听歌时长、喜欢的音乐风格（可多选）。<b>姓名务必先填</b>——多人标注全靠它区分，不填都算「匿名」。改名前后名字对不上的旧记录，会算在旧名字下（「我的」看不到），在「标注记录」切到「全部」逐条删除即可。资料随每条打分一起导出。
-        <h4><span class="va-num">5</span>心理压力（可选）</h4>
+        <h4 data-page-node-id="7fZwo1SF6SskpTCQVa4j99"><span data-page-node-id="UDzSDvcWDZIIddD2OL7Yxx" class="va-num"><!--pnid:lVsZgcAaLnVUM1KVohNLY2-->4</span><!--pnid:9xy0GotTtwCqcpTX2thL5F-->填标注人资料</h4><!--pnid:qWOU9A3NDvwemW5e0gnizi-->
+        右侧「标注人」面板：姓名、年龄、性别、家乡、MBTI、乐器学习、每天听歌时长、喜欢的音乐风格（可多选）。<b data-page-node-id="VqFyxRqxXft4x3Qfnbuhw0"><!--pnid:6ygIDymxfGmEffxs2HshQv-->姓名务必先填、且不要改名或共用</b><!--pnid:tDkSMAbCbq5mmKdoohwtZb-->——系统按姓名隔离每个人的资料、草稿、收听进度和记录；没填姓名不能保存。切换姓名会进入另一个人的独立空间，原资料不会带过去。资料只随你自己的记录导出。
+        <h4 data-page-node-id="BXDHJyU9W0v1iPgsSCTab6"><span data-page-node-id="Q4Sa0NhsyAhUntWft3Cdjn" class="va-num"><!--pnid:8yK4ilayINEqQEjZr6wuZe-->5</span><!--pnid:xBLclFbAKJA6E2kMZIKmKo-->心理压力（可选）</h4><!--pnid:CU2lnKwp4e5qns4q5k1GkU-->
         右侧「心理压力」面板：自己清楚就直接选自评等级、勾选压力来源（学业 / 工作 / 家庭事务等，可多选）；不确定就点「10 题压力自测（PSS-10）」，约 2 分钟出分。做完自动生成一张综合评价表（自评 + 来源 + 得分 + 建议），结果随每条标注一起导出 CSV（stress_ 开头的列）。
-        <h4><span class="va-num">6</span>看记录与进度</h4>
-        左下「标注记录」可搜索、修改、删除，点它的标题可以折叠（折叠后曲库列表更长）；顶部进度条和「我的记录」按钮看完成度。列表默认只显示「我的」，点「全部」可看其他人或你改名前的记录。
-        <h4><span class="va-num">7</span>导出与备份</h4>
-        右上「⬇ 导出」：<b>CSV（我的记录）</b>只导当前姓名打的分，一首歌一行，Excel 直接打开；多人合作时每人导自己的再汇总，填错名字 / 改名前的旧记录不会被导进来。<b>CSV（全部记录）</b>含所有标注人，每人每歌一行。<b>备份 JSON</b> 用于换电脑。导出会弹「另存为」窗口，自己选文件夹。换设备后用「⬆ 导入标注」还原。
-        <h4><span class="va-num">8</span>数据安全</h4>
-        每打一条分立即存到本机浏览器，闪退不丢数据；清浏览器数据或换电脑前记得先导出。全部快捷键按 <code>?</code> 查看。
+        <h4 data-page-node-id="Y7U6DGgXFUORA6Kziwl1FH"><span data-page-node-id="WdusuX4WTvh3QsdPvfWIOd" class="va-num"><!--pnid:ss7Nqsdxc0eMzBRDnpML8D-->6</span><!--pnid:ZUdaeB4xKXfGWfzQ9trTUj-->看记录与进度</h4><!--pnid:6jRXKQeXZc7uH7agQZQA2o-->
+        左下「我的标注记录」只能搜索和修改自己的记录，没有删除功能，也看不到其他标注人的历史。点标题可以折叠，顶部进度条只统计你自己的完成度。
+        <h4 data-page-node-id="NjaaTRGQrv7FOEwqkvkj0e"><span data-page-node-id="zuLgqj6LrUDvgc2PdrSpQi" class="va-num"><!--pnid:Gtb2aRd8v2fP1rGQzR7Er6-->7</span><!--pnid:jOLzOpb8TBTYEzkDFo3B0z-->导出与备份</h4><!--pnid:Vzsla2gMQu0opVIGaQas8Y-->
+        右上「⬇ 导出」只有<b data-page-node-id="O5mxQCIOk2RjOO4aBFekAu"><!--pnid:IV4tJcP2Ts1RgTUlo8U8Yw-->我的 CSV</b><!--pnid:fDofqYTK3H2q0bbDsFVihQ-->和<b data-page-node-id="wb7oJEJ9r3RKr0fvyT5WDq"><!--pnid:HQIz6wGDky3w3USMprr3UT-->我的备份 JSON</b><!--pnid:DYe7N9SM4rcL0gsCeNyz8l-->，都只含当前姓名的数据；多人合作时每人导自己的再由负责人汇总。导入备份时，他人的记录会被自动忽略。
+        <h4 data-page-node-id="PhghrHjlaHikfntbuIvbNc"><span data-page-node-id="wI5YtrfRUINZCunhIEOOkw" class="va-num"><!--pnid:TmvkY5ExVWR4pf23EBbad0-->8</span><!--pnid:xG4IZ9GqnzDnSC0nljVcya-->数据安全</h4><!--pnid:bLnRILrznBr9tboaIyKWT9-->
+        每打一条分立即存到本机浏览器；没有清空全部、撤销或删除记录的入口。清浏览器数据或换电脑前记得先导出自己的备份。注意：同一台电脑上只要输入相同姓名就能进入该姓名的空间，姓名不是密码；需要强隔离时请每人用自己的设备/浏览器，或接入带账号的后端。全部快捷键按 <code data-page-node-id="ccTVUeDIgnwiHFqFc7fyk0" data-pnid-children="jRIwQmEPRxv9DyrppviRRC">?</code><!--pnid:ZidCiHUNIU6XMOuDuUEWnD--> 查看。
       </div>
     </div>
   </div>
 
-  <!-- 压力自测弹窗 -->
-  <div class="va-modal" id="vaStressModal">
-    <div class="va-modal-card" style="width:min(640px,100%)">
-      <header><h2>📝 压力自测 · PSS-10（最近一个月）</h2><button class="va-btn tiny ghost" id="vaStressClose" type="button">✕</button></header>
-      <div class="va-help" id="vaStressQuiz"></div>
+  <!--pnid:oQIUnJDHlkHS9xgSfGSopm--><!-- 压力自测弹窗 -->
+  <div data-page-node-id="dbDfkRn0bz6GFZ8Ru1TYYP" class="va-modal" id="vaStressModal">
+    <div data-page-node-id="eFJ0vjrUcbqhuClTU5SSzP" class="va-modal-card" style="width:min(640px,100%)">
+      <header data-page-node-id="H9anUsxPEU2b65loeoQhPn"><h2 data-page-node-id="EApxzD1qbmtru3bFH9V3hf"><!--pnid:gQjHlrDJi86cXRLMUtGQYC-->📝 压力自测 · PSS-10（最近一个月）</h2><button data-page-node-id="PgmwVBNyL0S4U7DEzoSeDY" class="va-btn tiny ghost" id="vaStressClose" type="button"><!--pnid:CCSpEJw14KEhUCVjWzMfRB-->✕</button></header>
+      <div data-page-node-id="lPJGbM3FZT2gjxmD5K0Teq" class="va-help" id="vaStressQuiz"></div>
     </div>
   </div>
 
-  <!-- 快捷键弹窗 -->
-  <div class="va-modal" id="vaKeys">
-    <div class="va-modal-card">
-      <header><h2>快捷键</h2><button class="va-btn tiny ghost" id="vaKeysClose" type="button">✕</button></header>
-      <div class="va-klist">
-        <div class="va-krow"><span class="keys"><b class="va-key">Space</b></span>播放 / 暂停</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">S</b></span>保存并下一条</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">N</b></span>下一首（未标注）</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">P</b></span>上一首</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">←</b><b class="va-key">→</b></span>快退 / 快进 5 秒</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">R</b></span>重播本曲</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">X</b></span>清除当前这个打分</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">↑</b><b class="va-key">↓</b><b class="va-key">←</b><b class="va-key">→</b></span>微调打分位置 0.5%</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">Shift</b>+<b class="va-key">方向</b></span>大幅微调 2%</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">?</b></span>打开本面板</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">D</b></span>开关曲库随机发曲</div>
-        <div class="va-krow"><span class="keys"><b class="va-key">Esc</b></span>关闭弹层 / 退出编辑</div>
+  <!--pnid:5AzifZQj8VctdiJYYay1ZT--><!-- 快捷键弹窗 -->
+  <div data-page-node-id="varKAX2tqOabhuVWeeV0Hz" class="va-modal" id="vaKeys">
+    <div data-page-node-id="Hq4yakaymQneSOLt913Tr4" class="va-modal-card">
+      <header data-page-node-id="XOIbkE4HE17OOIGFmkVxF0"><h2 data-page-node-id="GcMTQoauOoDGzIlxfcUW8S"><!--pnid:5AwyaoP5RFGo0KBpQoniRi-->快捷键</h2><button data-page-node-id="SSLnk0xIUpcLuMrygNxzBG" class="va-btn tiny ghost" id="vaKeysClose" type="button"><!--pnid:8hiv5iVr7ozCrCH0VCYNid-->✕</button></header>
+      <div data-page-node-id="9GhXjiPlIcyH67BFREHPaQ" class="va-klist">
+        <div data-page-node-id="9itmOisnFYTZJseX4oSuM6" class="va-krow"><span data-page-node-id="LkR6QGm7XkeU3waHhJxccX" class="keys"><b data-page-node-id="EoswhjVzlMvd0zAUsXHUp6" class="va-key"><!--pnid:SOR1t6EmWmTlgO9rTDD6Dl-->Space</b></span><!--pnid:oSckczunS0HrS9kQGtV4V6-->播放 / 暂停</div>
+        <div data-page-node-id="oY5Wc6VfjsLp3OIQd0lRvd" class="va-krow"><span data-page-node-id="XmPGS56mbykhSm7rZXHLou" class="keys"><b data-page-node-id="JySzt1YLs2YWeaXfFOcvVg" class="va-key"><!--pnid:6lWXGIyRe2Pa3UDT4rGYhu-->S</b></span><!--pnid:PfASEE989awbvMmDPGs9wG-->保存并下一条</div>
+        <div data-page-node-id="zQ6HkltFCKR1rjFtaAtWyi" class="va-krow"><span data-page-node-id="9r9iN2L0MfeL6uNKo5TdRD" class="keys"><b data-page-node-id="mbuLeylhjuUL7G0p13NGjp" class="va-key"><!--pnid:rZBf2EYX0CQhRaLAKxseQE-->N</b></span><!--pnid:dAhz5VjlOp8kG5o1Bb3Dgv-->下一首（未标注）</div>
+        <div data-page-node-id="1cxclcxV3jSxXuOYy4c2cQ" class="va-krow"><span data-page-node-id="QmYfrp7nXP2YDeVOGsCv0E" class="keys"><b data-page-node-id="IWwvtzFvVknEG6MfallC6n" class="va-key"><!--pnid:YUcvvfUN69Q3IRYnjGyQKP-->P</b></span><!--pnid:NoIBoulqWzu86OPUKzZuYu-->上一首</div>
+        <div data-page-node-id="NLyPzZSx9WVCXAZMXHIRBs" class="va-krow"><span data-page-node-id="sbGKO0CB81HX7krIiSUf6b" class="keys"><b data-page-node-id="sdCiCxt3PLA0dt7FuVvkGY" class="va-key"><!--pnid:jZhkRUsHegXZxASe4NMbmy-->←</b><b data-page-node-id="BDQWD17S4hRS95Wwc0vn6W" class="va-key"><!--pnid:tu4RAc2OhuhjQ2fVTL4kHU-->→</b></span><!--pnid:0LpNACPKcUYAoInNuXV87Y-->快退 / 快进 5 秒</div>
+        <div data-page-node-id="aR91EzzgG3J4jgXEkg8E5d" class="va-krow"><span data-page-node-id="lorNeuyod4FctuNaedKWyi" class="keys"><b data-page-node-id="1gsPMh7VatnMaPXaRHa1oK" class="va-key"><!--pnid:C2XDnQ3CjxlTDIPU39D5iF-->R</b></span><!--pnid:9r1mtTmqTdwpNaeVBeQP2h-->重播本曲</div>
+        <div data-page-node-id="XGKnAIAUyamY14u7OWBhmA" class="va-krow"><span data-page-node-id="62OdqXR78I0dKT7QB9WZJp" class="keys"><b data-page-node-id="BgUlWoc3aqNy0eR65GRqwR" class="va-key"><!--pnid:oSOzBWWgaakOhYuKHC8wuI-->X</b></span><!--pnid:uihgLh9sG99rZono5m6Edm-->清除当前这个打分</div>
+        <div data-page-node-id="tHwSZYhoXzIOYAfVLohoaU" class="va-krow"><span data-page-node-id="3huBru73vKBTKbRadzjM44" class="keys"><b data-page-node-id="T6FM8Jns3qNL6qE7Qa1zcs" class="va-key"><!--pnid:K0zebH77R7IGhh4llskFIB-->↑</b><b data-page-node-id="pzZwRazgRZxl1VNKAh9MoA" class="va-key"><!--pnid:RweB3wMNl1c3R5ViLHFpWY-->↓</b><b data-page-node-id="ImHD2zxHfXPepRQckBhvgy" class="va-key"><!--pnid:I1s0f8ZCO4ArhN2sWVwKuP-->←</b><b data-page-node-id="h1IpwLiRwacgkVhXhLkX5o" class="va-key"><!--pnid:uWrfRNxaBavmHqjHJeXNhQ-->→</b></span><!--pnid:Sl7JOZa4yfVs9vjA6IOrYT-->微调打分位置 0.5%</div>
+        <div data-page-node-id="uWVEcjizX28Ki7IjFNwXbm" class="va-krow"><span data-page-node-id="J3SiNDSJ3CYdWloVz8rvJg" class="keys"><b data-page-node-id="i3o9lhNI624EuzTrQuYzfJ" class="va-key"><!--pnid:mrHVOxN02ThQvlITKa7C25-->Shift</b><!--pnid:Li2XwE45IohkVytLAWnGPX-->+<b data-page-node-id="Tr7KOBjTyvS42cGDGxn0Hf" class="va-key"><!--pnid:5Vz2Z6S7UJhQ9RdQ2Ig1Ix-->方向</b></span><!--pnid:RBPLqLLeuzW4ug0Jc3BeYQ-->大幅微调 2%</div>
+        <div data-page-node-id="wEW5pHxryZDWVn6Nl67YeJ" class="va-krow"><span data-page-node-id="wfhfZJwgM67TxjjjZuiRXE" class="keys"><b data-page-node-id="ixLqdqQ0gwVvIkgTk3hVXl" class="va-key"><!--pnid:tLVdXTMuFFZWuKcY0YV4hp-->?</b></span><!--pnid:UgIrQunD2lHW0figSgzw9Z-->打开本面板</div>
+        <div data-page-node-id="P1CVJs6sBsuMoAzJLwz1B0" class="va-krow"><span data-page-node-id="CIbxHiDUWtlgFGxeNm1FPQ" class="keys"><b data-page-node-id="LV1IPYwxFLiIE9HzH25lpw" class="va-key"><!--pnid:fUiB5vNE92Ong9Id6eXeQ2-->D</b></span><!--pnid:BZZRvIci0rL9omDCt3whsT-->开关曲库随机发曲</div>
+        <div data-page-node-id="glwe91NgszZ0o4E1WWBNLc" class="va-krow"><span data-page-node-id="2xsudkT80Jlpqvq0zcLh7j" class="keys"><b data-page-node-id="QeSZlTFer4u0sAu0FJUegt" class="va-key"><!--pnid:VMjHbpcNfF9BUzro0HJH37-->Esc</b></span><!--pnid:f1gjhTGALyFHeAy6M93YzP-->关闭弹层 / 退出编辑</div>
       </div>
     </div>
   </div>
 
-  <div class="va-toast" id="vaToast" role="status" aria-live="polite"></div>
-  <audio id="vaAudio" preload="metadata"></audio>
+  <div data-page-node-id="LFvkI1znaHrKuOt5Jv9Ywn" aria-live="polite" class="va-toast" id="vaToast" role="status"></div>
+  <audio data-page-node-id="83STxva8Hugdchod2PPmEd" id="vaAudio" preload="metadata"></audio>
 </div>
 
-<script>
+<script data-page-node-id="7PG1W6OSobj20JayoyY5Fo" data-pnid-children="BddoaPbfVs5O3bTf8gUieN">
 (function(){
   if(window.__vaInit) return; window.__vaInit=true;
   var $=function(id){return document.getElementById(id);};
-  var root=$('va-app'), cv=$('vaCanvas'), ctx=cv.getContext('2d'), audio=$('vaAudio');
+  var root=$('va-app'), audio=$('vaAudio');
   var FZ='-apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif';
   var KEY='va_annotator_v2', KEY_OLD='va_annotator_v1';
 
@@ -742,8 +766,9 @@ select.va-mini{padding:5px 4px;}
   /* ---------- 持久化 ---------- */
   var persistent=true;
   function empty(){ return {records:[],overrides:{},plays:{},drafts:{},queue:[],heard:{},
+    profiles:{},overridesBy:{},playsBy:{},draftsBy:{},heardBy:{},heardSecBy:{},lastExportBy:{},
     dims:JSON.parse(JSON.stringify(DEFDIMS)),
-    settings:{strict:0.8,remember:true,apiUrl:'',theme:'light',rand:false},
+    settings:{strict:0.8,remember:true,apiUrl:'',theme:'light',rand:false,scoreMode:'sam'},
     profile:{name:'',age:'',gender:'',hometown:'',mbti:'',instrument:'',listen:'',styles:[]}}; }
   function loadStore(){
     var raw=null;
@@ -751,32 +776,48 @@ select.va-mini{padding:5px 4px;}
     if(!raw){ try{ raw=localStorage.getItem(KEY_OLD); }catch(e){} }
     if(!raw && window.zcode && window.zcode.widgetState && window.zcode.widgetState.privateContent) raw=window.zcode.widgetState.privateContent;
     var s=empty();
-    if(raw){ try{ var p=JSON.parse(raw); s.records=p.records||[]; s.overrides=p.overrides||{}; s.plays=p.plays||{};
-      s.drafts=p.drafts||{}; s.queue=p.queue||[]; s.heard=p.heard||{}; s.lastExportAt=p.lastExportAt||0;
+    if(raw){ try{ var p=JSON.parse(raw); s.records=p.records||[]; s.queue=p.queue||[];
+      s.profiles=p.profiles||{}; s.overridesBy=p.overridesBy||{}; s.playsBy=p.playsBy||{};
+      s.draftsBy=p.draftsBy||{}; s.heardBy=p.heardBy||{}; s.heardSecBy=p.heardSecBy||{}; s.lastExportBy=p.lastExportBy||{};
       /* 初版不启用 Likert 打分：dims 恒为空。老记录里的 likert 分数仍保留，导出不丢 */
       s.settings=Object.assign(empty().settings,p.settings||{});
       s.profile=Object.assign(empty().profile,p.profile||{});
-      /* 一次性迁移①：统一执行"最少听满 80% 才能保存"；要改档位去 流程控制 里选，改完不会被再次自动覆盖 */
-      if(!s.settings.strict80){ s.settings.strict=0.8; s.settings.strict80=1; }
-      /* 同一人同一首歌只保留最新一条：每次启动都去重（老版本重复打分、多标签页互相覆盖都可能产生重复） */
-      var dupBefore=s.records.length; s.records=dedupRecords(s.records); s.dedupRemoved=dupBefore-s.records.length; s.dedupDone=1;
+      /* 标注人版锁定流程：至少实际听满 80%、自动缓存曲库；打分人不能改后端地址或门槛 */
+      s.settings.strict=0.8; s.settings.remember=true;
+      /* 旧版全局草稿/进度/修正只归到旧版当前姓名名下，避免新标注人继承他人的状态；
+         启动时不再自动去重删除任何人的记录（导出时才对自己的记录去重展示） */
+      var owner=s.profile.name||'';
+      if(owner){
+        if(!s.profiles[owner]) s.profiles[owner]=JSON.parse(JSON.stringify(s.profile));
+        if(!s.draftsBy[owner]&&p.drafts) s.draftsBy[owner]=p.drafts;
+        if(!s.heardBy[owner]&&p.heard) s.heardBy[owner]=p.heard;
+        if(!s.playsBy[owner]&&p.plays) s.playsBy[owner]=p.plays;
+        if(!s.overridesBy[owner]&&p.overrides) s.overridesBy[owner]=p.overrides;
+        if(!s.lastExportBy[owner]&&p.lastExportAt) s.lastExportBy[owner]=p.lastExportAt;
+      }
     }catch(e){} }
     return s;
   }
   var store=loadStore();
+  var saveWarned=false;
   function save(){
-    if(persistent){ try{ localStorage.setItem(KEY,JSON.stringify(store)); }catch(e){} }
+    if(persistent){
+      try{ localStorage.setItem(KEY,JSON.stringify(store)); }
+      catch(e){
+        persistent=false; $('vaWarn').hidden=false;
+        if(!saveWarned){ saveWarned=true; toast('⚠ 本机保存失败（浏览器存储可能已满或被禁用），请立即导出我的 CSV / 备份','bad'); }
+      }
+    }
     if(window.zcode && window.zcode.setWidgetState){ try{ window.zcode.setWidgetState({privateContent:JSON.stringify(store)}).catch(function(){}); }catch(e){} }
   }
   if(!persistent) $('vaWarn').hidden=false;
-  if(store.dedupRemoved>0) toast('已自动整理 '+store.dedupRemoved+' 条重复打分：同一首歌只保留最新一条','ok');
 
   /* ---------- 状态 ---------- */
   var tracks=[], curIndex=-1, cur=null;
-  var anchor=null, dragging=false, hoverPos=null;
+  var anchor=null, samSel={v:null,a:null};
   var anchors={}, editingId=null;
   var playCounted=false, trackStartAt=0, progDrag=false, filter='all';
-  var lk={}, activeDim=0, heard=store.heard;   /* 打分值 / 当前聚焦维度 / 每首听过的最大进度（持久化） */
+  var lk={}, activeDim=0, lastPlayPos=null, heardUnsaved=0;   /* 打分值 / 当前聚焦维度 / 实际收听时长累计（按标注人隔离） */
   var theme='light';                           /* light | dark —— 默认浅色，打开即白底 */
 
   /* ---------- 工具 ---------- */
@@ -784,7 +825,9 @@ select.va-mini{padding:5px 4px;}
   function fnv(str){ var h=2166136261>>>0; for(var i=0;i<str.length;i++){ h^=str.charCodeAt(i); h=Math.imul(h,16777619)>>>0; } return h.toString(36); }
   function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=(Math.random()*(i+1))|0, t=a[i]; a[i]=a[j]; a[j]=t; } }
   function fmtTime(s){ if(!isFinite(s)||s<0) s=0; var m=Math.floor(s/60), x=Math.floor(s%60); return m+':'+String(x).padStart(2,'0'); }
-  function fmtV(v){ return (v>0?'+':'')+v.toFixed(2); }
+  function fmtScore(v){ v=+v; return (v>0?'+':'')+(Number.isInteger(v)?v:v.toFixed(1)); }
+  function scoreToAnchor(){ return {x:samSel.v==null?0.5:(samSel.v/4+1)/2, y:samSel.a==null?0.5:1-(samSel.a/4+1)/2}; }
+  function syncSamFromAnchor(){ if(anchor){ samSel={v:+((anchor.x*2-1)*4).toFixed(2),a:+((1-anchor.y*2)*4).toFixed(2)}; } else samSel={v:null,a:null}; }
   function clamp(v){ return Math.min(1,Math.max(0,v)); }
   var toastTimer=null;
   function toast(msg,kind){ var t=$('vaToast'); t.textContent=msg; t.className='va-toast show'+(kind?' '+kind:'');
@@ -851,16 +894,48 @@ select.va-mini{padding:5px 4px;}
     return meta;
   }
   function effMeta(t){
-    var o=(store.overrides[t.id])||{}, m=Object.assign({},t.parsed);
+    var o=(myOverrides()[t.id])||{}, m=Object.assign({},t.parsed);
     for(var k in o){ if(k in o) m[k]=o[k]; }
     return m;
   }
-  function audioIdOf(name,size,lm){ return 'A-'+fnv(name+'|'+(size||0)+'|'+(lm||0)); }
+  function audioIdOf(name,size){ return 'A-'+fnv(name+'|'+(size||0)); }  /* 不用 lastModified：同一文件在不同人电脑上 ID 一致 */
 
   /* ---------- 标注人信息 ---------- */
   var STYLE_OPTS=['流行','摇滚','嘻哈/说唱','民谣','电子','爵士','古典','R&B','抒情','金属','其他'];
   var P={name:$('vaPName'),age:$('vaPAge'),gender:$('vaPGender'),home:$('vaPHome'),mbti:$('vaPMbti'),inst:$('vaPInst'),listen:$('vaPListen')};
-  function myName(){ return store.profile.name||'匿名'; }
+  function myName(){ return (store.profile.name||'').trim(); }
+  function hasName(){ return !!myName(); }
+  function scoped(map){ var n=myName(); if(!n) return {}; if(!map[n]) map[n]={}; return map[n]; }
+  function myRecords(){ var n=myName(); return n?store.records.filter(function(r){ return r.annotator_name===n; }):[]; }
+  function myDrafts(){ return scoped(store.draftsBy); }
+  function myHeardSec(){ return scoped(store.heardSecBy); }
+  function myPlays(){ return scoped(store.playsBy); }
+  function myOverrides(){ return scoped(store.overridesBy); }
+  function heardRatio(t){
+    if(!t||!audio.duration||!isFinite(audio.duration)) return 0;
+    return Math.min(1,(myHeardSec()[t.id]||0)/audio.duration);
+  }
+  function blankProfile(name){ return {name:name||'',age:'',gender:'',hometown:'',mbti:'',instrument:'',listen:'',styles:[],
+    stress:{level:'',sources:[],note:'',pss:null}}; }
+  function switchAnnotator(newName){
+    newName=(newName||'').trim();
+    var oldName=myName();
+    if(newName===oldName){ loadProfile(); return; }
+    if(oldName) store.profiles[oldName]=JSON.parse(JSON.stringify(store.profile));
+    store.profile=(newName&&store.profiles[newName])
+      ? Object.assign(blankProfile(newName),JSON.parse(JSON.stringify(store.profiles[newName])),{name:newName})
+      : blankProfile(newName);
+    if(newName) store.profiles[newName]=JSON.parse(JSON.stringify(store.profile));
+    anchors={}; anchor=null; samSel={v:null,a:null}; editingId=null; lk={}; activeDim=0; editWarned=false; lastPlayPos=null;
+    tracks.forEach(function(t){ t.plays=t.demo?(t.plays||0):(myPlays()[t.id]||0); });
+    save(); loadProfile(); updateMbtiLink(); fillFix(); loadCurrentSelection(); refresh();
+    if(newName) toast('已进入「'+newName+'」的独立空间：只显示自己的记录和进度','ok');
+  }
+  function ensureAnnotator(){
+    var typed=P.name.value.trim();
+    if(typed!==myName()) switchAnnotator(typed);
+    return hasName();
+  }
   function myStyles(){ return store.profile.styles||[]; }
   function renderStyles(){
     var box=$('vaPStyles'), sel=myStyles();
@@ -871,6 +946,7 @@ select.va-mini{padding:5px 4px;}
   }
   $('vaPStyles').addEventListener('click',function(e){
     var b=e.target.closest('.va-style'); if(!b) return;
+    if(!requireName('选喜欢的风格')) return;
     var s=b.dataset.s, sel=myStyles(), i=sel.indexOf(s);
     if(i>=0) sel.splice(i,1); else sel.push(s);
     store.profile.styles=sel; save(); renderStyles();
@@ -886,13 +962,24 @@ select.va-mini{padding:5px 4px;}
   }
   function bindProfile(){
     var handler=function(){
-      store.profile={name:P.name.value.trim(),age:P.age.value.trim(),gender:P.gender.value,
+      if(!hasName()){
+        if(!P.name.value.trim()) return;
+        var snap={age:P.age.value,gender:P.gender.value,home:P.home.value,mbti:P.mbti.value,inst:P.inst.value,listen:P.listen.value};
+        if(!ensureAnnotator()) return;
+        P.age.value=snap.age; P.gender.value=snap.gender; P.home.value=snap.home;
+        P.mbti.value=snap.mbti; P.inst.value=snap.inst; P.listen.value=snap.listen;
+      }
+      store.profile={name:myName(),age:P.age.value.trim(),gender:P.gender.value,
         hometown:P.home.value.trim(),mbti:P.mbti.value.trim().toUpperCase(),
         instrument:P.inst.value,listen:P.listen.value,styles:store.profile.styles||[],
         stress:store.profile.stress};
+      store.profiles[myName()]=JSON.parse(JSON.stringify(store.profile));
       save(); updateMbtiLink(); refresh();
     };
-    for(var k in P){ P[k].addEventListener('input',handler); }
+    for(var k in P){ if(k!=='name'){ P[k].addEventListener('input',handler);
+      P[k].addEventListener('focus',function(){ if(!hasName()&&!P.name.value.trim()) requireName('填标注人资料'); }); } }
+    P.name.addEventListener('change',function(){ switchAnnotator(P.name.value); });
+    P.name.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); switchAnnotator(P.name.value); P.name.blur(); } });
   }
   $('vaMbtiLink').addEventListener('click',function(e){
     if(window.zcode && window.zcode.openExternal){ e.preventDefault(); window.zcode.openExternal({href:this.href}); }
@@ -931,12 +1018,22 @@ select.va-mini{padding:5px 4px;}
   }
   $('vaStressSrc').addEventListener('click',function(e){
     var b=e.target.closest('.va-style'); if(!b) return;
+    if(!requireName('填心理压力')) return;
     var s=b.dataset.s, sel=stressData().sources, i=sel.indexOf(s);
     if(i>=0) sel.splice(i,1); else sel.push(s);
     save(); renderStressSrc(); renderStressSummary();
   });
-  $('vaStressSelf').addEventListener('change',function(){ stressData().level=this.value; save(); renderStressSummary(); });
-  $('vaStressNote').addEventListener('input',function(){ stressData().note=this.value.trim(); save(); });
+  $('vaStressSelf').addEventListener('change',function(){
+    var v=this.value;
+    if(!requireName('填心理压力')){ this.value=''; return; }
+    stressData().level=v; this.value=v; save(); renderStressSummary();
+  });
+  $('vaStressNote').addEventListener('focus',function(){ if(!hasName()&&!P.name.value.trim()) requireName('填心理压力'); });
+  $('vaStressNote').addEventListener('input',function(){
+    var v=this.value;
+    if(!hasName()){ if(!P.name.value.trim()) return; if(!ensureAnnotator()) return; this.value=v; }
+    stressData().note=v.trim(); save();
+  });
   $('vaStressTestLink').addEventListener('click',function(e){ e.preventDefault(); openStressQuiz(); });
 
   /* --- 综合评价表：自评 + 来源 + PSS-10 → 一张表（tmpPss 传本次刚算出的结果，用于弹窗内预览） --- */
@@ -1035,6 +1132,7 @@ select.va-mini{padding:5px 4px;}
       +'<button class="va-quizbig go" id="vaStressSave" type="button">💾 保存到我的资料（Save）</button>'
       +'<button class="va-quizbig plain" id="vaStressRedo" type="button">↺ 重新测一遍</button></div>';
     $('vaStressSave').addEventListener('click',function(){
+      if(!requireName('保存压力自测')) return;
       stressData().pss={score:score,level:lv,answers:ans.slice(),doneAt:new Date().toISOString()};
       save(); renderStressUI(); closeStressQuiz();
       toast('已保存压力自测结果：'+score+' 分（压力'+lv+'）','ok');
@@ -1047,7 +1145,8 @@ select.va-mini{padding:5px 4px;}
   function activeKey(){ var d=dims()[activeDim]; return d?d.key:null; }
   function missing(){
     var m=[];
-    if(!anchor) m.push('在画布上点一下');
+    if(samSel.v==null) m.push(scoreMode()==='canvas'?'在画布上点一下':'选效价小人');
+    if(samSel.a==null&&scoreMode()!=='canvas') m.push('选唤醒度小人');
     dims().forEach(function(d){ if(lk[d.key]==null) m.push(d.label); });
     return m;
   }
@@ -1078,49 +1177,84 @@ select.va-mini{padding:5px 4px;}
     lk[d.key]=v; activeDim=i; saveDraft(); renderLikert(); updateReadouts();
   }
   function saveDraft(){
-    if(!cur) return;
-    store.drafts[cur.id]={x:anchor?anchor.x:null,y:anchor?anchor.y:null,lk:JSON.parse(JSON.stringify(lk))};
+    if(!cur||isDemo(cur)||!hasName()) return;
+    myDrafts()[cur.id]={x:anchor?anchor.x:null,y:anchor?anchor.y:null,sam:{v:samSel.v,a:samSel.a},lk:JSON.parse(JSON.stringify(lk))};
     save();
   }
   /* ---------- 记录查询 ---------- */
-  function myRec(audioId){
-    for(var i=store.records.length-1;i>=0;i--){
-      var r=store.records[i];
-      if(r.audio_id===audioId && r.annotator_name===myName()) return r;
+  function myRec(t){
+    if(!t||!hasName()) return null;
+    var n=myName(), best=null, bestT=-1;
+    store.records.forEach(function(r){
+      if(r.annotator_name===n && (r.audio_id===t.id || r.file_name===t.name)){
+        var tt=Date.parse(r.updated_at||r.saved_at||0)||0;
+        if(tt>=bestT){ best=r; bestT=tt; }
+      }
+    });
+    return best;
+  }
+  function annotatedByMe(t){ return !!myRec(t); }
+  function isDemo(t){ return !!(t&&t.demo); }
+  /* 切换姓名 / 导入备份后，把当前曲在这个人名下的已保存分或草稿重新载入中间打分区，
+     否则记录列表里有、中间小人却是空白，看起来像数据丢了 */
+  function loadCurrentSelection(){
+    anchor=null; samSel={v:null,a:null}; editingId=null; lk={}; activeDim=0; editWarned=false;
+    if(!cur||isDemo(cur)) return;
+    var rec=myRec(cur), d=myDrafts()[cur.id]||null;
+    if(rec){
+      editingId=rec.record_id;
+      anchor={x:rec.x,y:rec.y}; anchors[cur.id]=anchor; syncSamFromAnchor();
+      lk=rec.likert?JSON.parse(JSON.stringify(rec.likert)):{};
+    }else if(d){
+      anchor=(d.x!=null)?{x:d.x,y:d.y}:null;
+      if(d.sam) samSel={v:d.sam.v,a:d.sam.a}; else syncSamFromAnchor();
+      if(samSel.v==null&&samSel.a==null) anchor=null; else anchor=scoreToAnchor();
+      lk=d.lk?JSON.parse(JSON.stringify(d.lk)):{};
     }
-    return null;
   }
-  function annotatedByMe(t){ return !!myRec(t.id); }
-  function ratersOf(id){
-    var seen={}, n=0;
-    store.records.forEach(function(r){ if(r.audio_id===id && !seen[r.annotator_name]){ seen[r.annotator_name]=1; n++; } });
-    return n;
+  /* 资料/压力/风格必须先有姓名才保存，避免先填后填名时被新空间覆盖、悄悄丢失 */
+  function requireName(what){
+    if(ensureAnnotator()) return true;
+    toast('请先填写姓名，再'+what+'：没填姓名时填的内容不会保存','bad');
+    P.name.focus();
+    return false;
   }
+  function formalTracks(){ return tracks.filter(function(t){ return !t.demo; }); }
+  var demoCheckedId=null, demoFeedback='', demoDone={};
 
   /* ---------- 曲库 ---------- */
   function addFiles(fileList){
     var files=Array.prototype.slice.call(fileList).filter(function(f){
       return /^audio\//.test(f.type||'')||/\.(wav|mp3|ogg|oga|m4a|flac|aac|wma|opus|webm)$/i.test(f.name); });
     if(!files.length){ toast('未识别到音频文件','bad'); return; }
-    var seen={}, added=0;
-    tracks.forEach(function(t){ seen[t.id]=1; });
+    var seen={}, seenName={}, added=0, skippedDup=0, sameName=0;
+    tracks.forEach(function(t){ seen[t.id]=1; seenName[t.name]=1; });
     files.forEach(function(f){
-      var id=audioIdOf(f.name,f.size,f.lastModified);
-      if(seen[id]) return; seen[id]=1;
-      tracks.push({id:id,name:f.name,url:URL.createObjectURL(f),parsed:parseName(f.name),plays:store.plays[id]||0});
+      var id=audioIdOf(f.name,f.size);
+      if(seen[id]){ skippedDup++; return; }
+      if(seenName[f.name]) sameName++;
+      seen[id]=1; seenName[f.name]=1;
+      tracks.push({id:id,name:f.name,url:URL.createObjectURL(f),parsed:parseName(f.name),plays:myPlays()[id]||0});
       added++;
-      if(store.settings.remember) idbPut({id:id,name:f.name,size:f.size,lm:f.lastModified,blob:f});
+      idbPut({id:id,name:f.name,size:f.size,lm:f.lastModified,blob:f});
     });
     refresh();
-    if(added) toast('已导入 '+added+' 首（按导入顺序排列）','ok');
+    if(added&&(skippedDup||sameName))
+      toast('已导入 '+added+' 首；跳过重复音频 '+skippedDup+' 首（同名同大小已在曲库）'
+        +(sameName?'；另有 '+sameName+' 首与已有歌曲同名但大小不同，分数可能按文件名对到同一条记录，请确认不是导错文件':''),'bad');
+    else if(added) toast('已导入 '+added+' 首（按导入顺序排列）','ok');
+    else if(skippedDup) toast('没有新增：'+skippedDup+' 首重复音频已跳过（同名同大小已在曲库）','bad');
     if(curIndex<0 && tracks.length) selectTrack(0);
   }
   $('vaFile').addEventListener('change',function(e){ addFiles(e.target.files); e.target.value=''; });
   root.addEventListener('dragover',function(e){ e.preventDefault(); });
   root.addEventListener('drop',function(e){ e.preventDefault(); if(e.dataTransfer && e.dataTransfer.files.length) addFiles(e.dataTransfer.files); });
   $('vaShuffle').addEventListener('click',function(){
-    if(!tracks.length){ toast('曲库为空'); return; }
-    var c=cur; shuffle(tracks); curIndex=c?tracks.indexOf(c):curIndex; refresh(); toast('曲库已随机重排');
+    var formal=formalTracks();
+    if(!formal.length){ toast('还没有正式曲目可重排'); return; }
+    var c=cur, demos=tracks.filter(function(t){ return t.demo; });
+    shuffle(formal); tracks=demos.concat(formal);
+    curIndex=c?tracks.indexOf(c):curIndex; refresh(); toast('正式曲库已随机重排（示范歌曲仍在最前面）');
   });
   $('vaFilter').addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b) return;
@@ -1133,25 +1267,8 @@ select.va-mini{padding:5px 4px;}
     toast(this.checked?'已开启随机发曲（随机跳下一首）':'已关闭随机发曲（按曲库从上到下）');
   });
 
-  /* 单曲移出曲库：不动电脑文件、不删已存分数记录（记录按 audio_id 留着，以后重新导入同一文件会重新关联） */
-  function removeTrack(id){
-    var i=-1; for(var k=0;k<tracks.length;k++){ if(tracks[k].id===id){ i=k; break; } }
-    if(i<0) return;
-    var nm=tracks[i].name.replace(/\.[a-z0-9]+$/i,'');
-    if(!confirm('确定把「'+nm+'」移出曲库？\n\n只是从本软件移除，电脑里的文件不受影响；已保存的分数记录仍会保留。')) return;
-    var wasCur=(i===curIndex);
-    tracks.splice(i,1); idbDel(id);
-    if(wasCur){
-      audio.pause();
-      if(curIndex>=tracks.length) curIndex=tracks.length-1;
-      if(curIndex<0){ curIndex=-1; cur=null; anchor=null; editingId=null; audio.removeAttribute('src'); }
-    }else if(i<curIndex){ curIndex--; }
-    refresh();
-    if(wasCur && curIndex>=0) selectTrack(curIndex,true);
-    toast('已移出曲库：'+nm);
-  }
 
-  /* ---------- 示例音频 ---------- */
+  /* ---------- 示范歌曲：教学样本，计入记录/进度/导出，is_demo=1 标记 ---------- */
   function bufferToWav(buffer){
     var sr=buffer.sampleRate, len=buffer.length, ch=buffer.numberOfChannels;
     var bytes=44+len*ch*2, ab=new ArrayBuffer(bytes), dv=new DataView(ab);
@@ -1189,76 +1306,101 @@ select.va-mini{padding:5px 4px;}
     }
     return octx.startRendering().then(bufferToWav);
   }
-  var DEMOS=[{kind:'happy',name:'CN_流行_track01_seg01_lyric01_human.wav'},{kind:'sad',name:'JP_民谣_track02_seg01_lyric01_human.wav'},{kind:'tense',name:'US_电子_track03_seg02_lyric02_AI.wav'}];
+  var DEMOS=[
+    {kind:'happy',label:'明快',name:'示范1_明快_练习用.wav',v:[2,3],a:[1,3],
+     guide:'这首节奏快、音调明亮，听起来开心有活力。第一行选偏右的笑脸小人，第二行选肚子星星偏大的小人。'},
+    {kind:'sad',label:'忧伤',name:'示范2_忧伤_练习用.wav',v:[-3,-2],a:[-3,-1],
+     guide:'这首速度慢、音调低沉，听起来忧伤安静。第一行选偏左的难过小人，第二行选肚子星星很小、很平静的小人。'},
+    {kind:'tense',label:'紧张',name:'示范3_紧张_练习用.wav',v:[-3,-1],a:[2,3],
+     guide:'这首节奏急促、声音尖锐，听起来紧张不安。第一行选偏左的难受小人，第二行选肚子星星很大的激动小人。'}
+  ];
   function addDemo(){
     var btn=$('vaDemoBtn'); btn.disabled=true; var oldLabel=btn.textContent; btn.textContent='⏳ 合成中…';
     var done=function(){ btn.disabled=false; btn.textContent=oldLabel; };
-    var seen={}; tracks.forEach(function(t){ seen[t.id]=1; });
-    var chain=Promise.resolve(), n=0;
+    var existing=tracks.filter(function(t){ return t.demo; });
+    if(existing.length){ done(); selectTrack(tracks.indexOf(existing[0]),true); toast('先听示范歌曲练一遍，样本分计入记录和进度','ok'); return; }
+    var chain=Promise.resolve(), made=[];
     DEMOS.forEach(function(d){
       chain=chain.then(function(){
         return synthDemo(d.kind).then(function(blob){
-          var id=audioIdOf(d.name,blob.size,0);
-          if(seen[id]) return; seen[id]=1;
-          tracks.push({id:id,name:d.name,url:URL.createObjectURL(blob),parsed:parseName(d.name),plays:store.plays[id]||0,demo:true});
-          n++;
+          var id='DEMO-'+d.kind;
+          made.push({id:id,name:d.name,url:URL.createObjectURL(blob),parsed:{country:'示范',style:d.label,track:'',segment:'',lyric:'',source:'练习'},
+            plays:0,demo:true,demoKind:d.kind,demoLabel:d.label,demoGuide:d.guide,refV:d.v,refA:d.a});
         });
       });
     });
     chain.then(function(){
-      refresh();
-      if(curIndex<0 && tracks.length) selectTrack(0);
-      done();
-      toast(n?'已生成 '+n+' 首示例音频（明快 / 忧伤 / 紧张）':'示例音频已在曲库中','ok');
-    }).catch(function(){ done(); toast('示例生成失败：本环境不支持 Web Audio 离线渲染','bad'); });
+      tracks=made.concat(tracks);
+      if(cur) curIndex=tracks.indexOf(cur);
+      refresh(); done();
+      selectTrack(0,true);
+      toast('已生成 3 首示范歌曲：样本分计入记录、进度和导出（带 is_demo 标记）','ok');
+    }).catch(function(){ done(); toast('示范生成失败：本环境不支持 Web Audio 离线渲染','bad'); });
   }
+
   $('vaDemoBtn').addEventListener('click',addDemo);
 
   /* ---------- 选曲与播放 ---------- */
   function selectTrack(i,force){
     if(i<0||i>=tracks.length) return;
     /* 未保存提醒：当前这首打了分还没存（草稿里有位置），切换前先问 */
-    if(!force && cur && cur.id!==tracks[i].id){
-      var d=store.drafts[cur.id];
-      if(d && d.x!=null && !confirm('⚠ 第 '+(curIndex+1)+' 首还没保存\n\n你打了分但没点保存，现在切换不会计入记录。分数只是暂存，随时可以点回来继续保存。\n\n「确定」= 仍然切换\n「取消」= 留下先保存')) return;
+    if(!force && cur && !isDemo(cur) && cur.id!==tracks[i].id){
+      var d=myDrafts()[cur.id];
+      if(d && (d.x!=null||(d.sam&&(d.sam.v!=null||d.sam.a!=null))) && !confirm('⚠ 第 '+(curIndex+1)+' 首还没保存\n\n你打了分但没点保存，现在切换不会计入记录。分数只是暂存，随时可以点回来继续保存。\n\n「确定」= 仍然切换\n「取消」= 留下先保存')) return;
     }
     /* 防重复打分：任何途径切到"自己已打过分"的曲子都先警告（曲库点击 / 上一首 / 快捷键 P 都走这里）。
        记录列表里显式点「修改这条」传 force=true 跳过（按钮本身已表明意图） */
-    var r=myRec(tracks[i].id), viaIntent=false;
+    var r=isDemo(tracks[i])?null:myRec(tracks[i]), viaIntent=false;
     if(r && i!==curIndex){
-      if(!force && !confirm('⚠ 这首歌你已经打过分了\n\n当前分数：V='+fmtV(r.valence)+'   A='+fmtV(r.arousal)
+      if(!force && !confirm('⚠ 这首歌你已经打过分了\n\n当前分数：效价 '+fmtScore(r.valence)+'   唤醒度 '+fmtScore(r.arousal)
         +'\n保存时间：'+recTime(r.saved_at)+'\n\n「确定」= 进入修改，保存后会覆盖原分数\n「取消」= 什么都不改变')) return;
       viaIntent=true;   /* 刚确认过要改 / 点了「修改这条」：第一次点画布不再重复弹确认 */
     }
-    curIndex=i; cur=tracks[i];
+    curIndex=i; cur=tracks[i]; lastPlayPos=null;
     audio.src=cur.url;
     audio.play().catch(function(){});
     playCounted=false; trackStartAt=performance.now();
 
-    var rec=myRec(cur.id), d=store.drafts[cur.id]||null;
+    demoCheckedId=null; demoFeedback='';
+    var rec=myRec(cur), d=(myDrafts()[cur.id]||null);
     if(rec){
-      editingId=rec.record_id; editWarned=viaIntent;   /* 刚明确要改（viaIntent）就不重复问；其他进入方式仍启用"改动前确认" */
-      anchor={x:rec.x,y:rec.y}; anchors[cur.id]=anchor;
+      editingId=rec.record_id; editWarned=viaIntent;
+      anchor={x:rec.x,y:rec.y}; anchors[cur.id]=anchor; syncSamFromAnchor();
       lk=rec.likert?JSON.parse(JSON.stringify(rec.likert)):{};
     }else{
       editingId=null; editWarned=false;
       anchor=(d&&d.x!=null)?{x:d.x,y:d.y}:(anchors[cur.id]||null);
+      if(d&&d.sam) samSel={v:d.sam.v,a:d.sam.a}; else syncSamFromAnchor();
+      if(samSel.v==null&&samSel.a==null) anchor=null; else anchor=scoreToAnchor();
       lk=(d&&d.lk)?JSON.parse(JSON.stringify(d.lk)):{};
     }
     activeDim=0;
     refresh();
   }
+  function nextDemoOrFormal(){
+    var demos=tracks.filter(function(t){ return t.demo; });
+    var pos=demos.indexOf(cur);
+    if(pos>=0 && pos<demos.length-1){ selectTrack(tracks.indexOf(demos[pos+1]),true); return true; }
+    var formal=formalTracks();
+    if(formal.length){
+      var todo=formal.filter(function(t){ return !annotatedByMe(t); })[0]||formal[0];
+      selectTrack(tracks.indexOf(todo),true); toast('示范练完了，开始正式打分','ok'); return true;
+    }
+    toast('🎉 3 首示范都练完了，导入正式音频就可以开始打分','ok'); return false;
+  }
   function nextTrack(){
-    if(!tracks.length) return false;
-    var rand=$('vaRand').checked, idx=-1;
+    if(isDemo(cur)) return nextDemoOrFormal();
+    var formal=formalTracks();
+    if(!formal.length) return false;
+    var rand=$('vaRand').checked, idx=-1, pos=formal.indexOf(cur);
     if(rand){
       var cands=[];
-      tracks.forEach(function(t,i){ if(i!==curIndex && !annotatedByMe(t)) cands.push(i); });
+      formal.forEach(function(t){ if(t!==cur && !annotatedByMe(t)) cands.push(tracks.indexOf(t)); });
       if(cands.length) idx=cands[(Math.random()*cands.length)|0];
     }else{
-      for(var s=1;s<=tracks.length;s++){
-        var i2=(curIndex+s)%tracks.length;
-        if(i2!==curIndex && !annotatedByMe(tracks[i2])){ idx=i2; break; }
+      for(var s=1;s<=formal.length;s++){
+        var t2=formal[(pos+s)%formal.length];
+        if(t2!==cur && !annotatedByMe(t2)){ idx=tracks.indexOf(t2); break; }
       }
     }
     if(idx<0){ toast('🎉 当前曲库你已全部标注完成','ok'); return false; }
@@ -1273,22 +1415,40 @@ select.va-mini{padding:5px 4px;}
   $('vaPlay').addEventListener('click',togglePlay);
   $('vaPrev').addEventListener('click',prevTrack);
   $('vaNext').addEventListener('click',nextTrack);
-  $('vaReplay').addEventListener('click',function(){ if(!audio.src) return; audio.currentTime=0; playCounted=false; audio.play().catch(function(){}); });
+  $('vaReplay').addEventListener('click',function(){ if(!audio.src) return; lastPlayPos=null; audio.currentTime=0; playCounted=false; audio.play().catch(function(){}); });
+  var warnedNoNameId=null;
   audio.addEventListener('play',function(){
     $('vaPlay').textContent='⏸';
+    if(cur&&!isDemo(cur)){
+      ensureAnnotator();
+      if(!hasName()&&warnedNoNameId!==cur.id){
+        warnedNoNameId=cur.id;
+        toast('请先填写姓名再听：没填姓名时听歌进度不计入 80%','bad');
+      }
+    }
     if(!playCounted && cur){
       playCounted=true;
-      cur.plays=(store.plays[cur.id]||0)+1; store.plays[cur.id]=cur.plays;
-      save(); renderNow(); updateStats(); renderPlaylist();
+      if(isDemo(cur)){ cur.plays=(cur.plays||0)+1; }
+      else { cur.plays=(myPlays()[cur.id]||0)+1; if(hasName()) myPlays()[cur.id]=cur.plays; save(); }
+      renderNow(); updateStats(); renderPlaylist();
     }
   });
-  audio.addEventListener('pause',function(){ $('vaPlay').textContent='▶'; });
+  audio.addEventListener('pause',function(){ $('vaPlay').textContent='▶'; save(); });
+  window.addEventListener('pagehide',function(){ save(); });
   audio.addEventListener('ended',function(){ if(cur && annotatedByMe(cur)) nextTrack(); });
   audio.addEventListener('loadedmetadata',function(){ $('vaTdur').textContent=fmtTime(audio.duration); });
   audio.addEventListener('timeupdate',function(){
-    if(!progDrag && isFinite(audio.duration) && audio.duration>0){
+    if(isFinite(audio.duration) && audio.duration>0){
       var p=audio.currentTime/audio.duration;
-      if(cur && p>(heard[cur.id]||0)) heard[cur.id]=p;
+      if(cur && !isDemo(cur) && hasName() && !audio.paused && lastPlayPos!=null){
+        var delta=audio.currentTime-lastPlayPos;
+        if(delta>0 && delta<1.5){
+          myHeardSec()[cur.id]=(myHeardSec()[cur.id]||0)+delta;
+          heardUnsaved+=delta;
+          if(heardUnsaved>=5){ heardUnsaved=0; save(); }  /* 听歌进度每5秒落盘，关页面不丢已听比例 */
+        }
+      }
+      lastPlayPos=audio.currentTime; renderNow();
       $('vaProg').value=Math.round(p*1000);
       $('vaProg').style.setProperty('--p',(p*100).toFixed(2)+'%');
       $('vaTcur').textContent=fmtTime(audio.currentTime);
@@ -1298,261 +1458,273 @@ select.va-mini{padding:5px 4px;}
   $('vaProg').addEventListener('pointerup',function(){ progDrag=false; });
   $('vaProg').addEventListener('input',function(){
     this.style.setProperty('--p',(this.value/10)+'%');
+    lastPlayPos=null;
     if(isFinite(audio.duration)&&audio.duration>0) audio.currentTime=this.value/1000*audio.duration;
   });
   $('vaVol').addEventListener('input',function(){ audio.volume=this.value/100; this.style.setProperty('--p',this.value+'%'); });
   audio.volume=0.9; $('vaVol').style.setProperty('--p','90%');
 
-  /* ---------- VA 画布 ---------- */
-  var PAL={
-    pos:'#3ddc97', neg:'#fb6c7d',
-    quads:[
-      {c:'rgba(56,189,248,.10)', t:'#7dd3fc', cl:'rgba(56,189,248,.20)', tl:'#0369a1', h:'积极 · 激动', s:'兴奋 / 喜悦 / 活力', e:'🔆'},
-      {c:'rgba(251,113,133,.09)', t:'#fda4af', cl:'rgba(251,113,133,.17)', tl:'#be123c', h:'消极 · 激动', s:'紧张 / 愤怒 / 刺激', e:'⚡'},
-      {c:'rgba(148,163,184,.06)', t:'#94a3b8', cl:'rgba(148,163,184,.15)', tl:'#475569', h:'消极 · 平静', s:'低落 / 忧伤 / 慵懒', e:'🌧'},
-      {c:'rgba(61,220,151,.08)', t:'#6ee7b7', cl:'rgba(61,220,151,.18)', tl:'#047857', h:'积极 · 平静', s:'放松 / 惬意 / 舒缓', e:'🍃'}
-    ]
+  /* ---------- SAM 小人图打分（两行，-4 到 +4） ---------- */
+  var SAM_WORDS={
+    v:{'-4':'很难受','0':'中性','4':'很开心'},
+    a:{'-4':'很平静','0':'中性','4':'很激动'}
   };
-  /* 画布配色：深色 / 浅色两套 */
-  var CV={
-    dark:{bg1:'#0d1220',bg2:'#080b12',grid:'rgba(255,255,255,.035)',grid2:'rgba(255,255,255,.07)',
-      axis:'rgba(255,255,255,.22)',axisDot:'rgba(255,255,255,.32)',label:'rgba(255,255,255,.42)',
-      neutral:'rgba(255,255,255,.11)',cross:'rgba(255,255,255,.22)',crossDot:'rgba(255,255,255,.55)',
-      pillBg:'rgba(10,13,20,.92)',pillLine:'rgba(255,255,255,.5)',sub:'#8b93a7',border:'rgba(255,255,255,.06)',
-      anchorLine:'rgba(139,92,246,.6)',anchorTxt:'#c4b5fd'},
-    light:{bg1:'#ffffff',bg2:'#f4f7fc',grid:'rgba(15,23,42,.05)',grid2:'rgba(15,23,42,.11)',
-      axis:'rgba(15,23,42,.28)',axisDot:'rgba(15,23,42,.45)',label:'rgba(15,23,42,.55)',
-      neutral:'rgba(15,23,42,.14)',cross:'rgba(15,23,42,.18)',crossDot:'rgba(15,23,42,.45)',
-      pillBg:'rgba(255,255,255,.96)',pillLine:'rgba(15,23,42,.35)',sub:'#64748b',border:'rgba(15,23,42,.10)',
-      anchorLine:'rgba(124,92,247,.7)',anchorTxt:'#6d4ff0'}
-  };
-  function cvT(){ return CV[theme]||CV.dark; }
-  function rr(x,y,w,h,r){
-    ctx.beginPath();
-    ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r);
-    ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath();
-  }
-  function pill(px,py,text,color,bg){
-    ctx.font='700 11px '+FZ;
-    var w=ctx.measureText(text).width+14, h=20, x=px-w/2, y=py-h/2;
-    ctx.fillStyle=bg||'rgba(10,13,20,.92)'; rr(x,y,w,h,10); ctx.fill();
-    ctx.strokeStyle=color; ctx.lineWidth=1; ctx.stroke();
-    ctx.fillStyle=color; ctx.textAlign='center'; ctx.textBaseline='middle';
-    ctx.fillText(text,px,py+.5);
-  }
-  function sizeCanvas(){
-    var r=cv.getBoundingClientRect(); if(r.width<10) return;
-    var dpr=window.devicePixelRatio||1;
-    cv.width=Math.round(r.width*dpr); cv.height=Math.round(r.height*dpr);
-    drawVA();
-  }
-  function quadName(p){
-    var cx=Math.abs(p.x-0.5), cy=Math.abs(p.y-0.5);
-    if(cx<0.06 && cy<0.06) return '中性';
-    return (p.x>=0.5?'积极':'消极')+' · '+(p.y<0.5?'激动':'平静');
-  }
-  function drawVA(){
-    var T=cvT();
-    var dpr=window.devicePixelRatio||1, W=cv.width/dpr, H=cv.height/dpr;
-    if(!(W>10)) return;
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-    ctx.clearRect(0,0,W,H);
-
-    /* 底 */
-    var g=ctx.createLinearGradient(0,0,0,H);
-    g.addColorStop(0,T.bg1); g.addColorStop(1,T.bg2);
-    ctx.fillStyle=g; rr(0,0,W,H,19); ctx.fill();
-
-    /* 四象限染色 */
-    ctx.save(); rr(1,1,W-2,H-2,18); ctx.clip();
-    var cen=[[0.75,0.25],[0.25,0.25],[0.25,0.75],[0.75,0.75]];
-    PAL.quads.forEach(function(q,i){
-      var cx=cen[i][0]*W, cy=cen[i][1]*H, R=Math.max(W,H)*0.62;
-      var rg=ctx.createRadialGradient(cx,cy,0,cx,cy,R);
-      rg.addColorStop(0,theme==='light'?q.cl:q.c); rg.addColorStop(1,'rgba(0,0,0,0)');
-      ctx.fillStyle=rg; ctx.fillRect(0,0,W,H);
-    });
-    /* 网格 */
-    ctx.strokeStyle=T.grid; ctx.lineWidth=1;
-    for(var i=1;i<20;i++){
-      if(i===10) continue;
-      var x=Math.round(W*i/20)+.5, y=Math.round(H*i/20)+.5;
-      ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,H); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(W,y); ctx.stroke();
-    }
-    ctx.strokeStyle=T.grid2;
-    for(var k=1;k<4;k++){
-      var mx=Math.round(W*k/4)+.5, my=Math.round(H*k/4)+.5;
-      ctx.beginPath(); ctx.moveTo(mx,0); ctx.lineTo(mx,H); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(0,my); ctx.lineTo(W,my); ctx.stroke();
-    }
-    ctx.restore();
-
-    /* 象限文案 */
-    var pad=17;
-    var layout=[{a:'left',b:'top',x:pad,y:pad},{a:'right',b:'top',x:W-pad,y:pad},{a:'left',b:'bottom',x:pad,y:H-pad},{a:'right',b:'bottom',x:W-pad,y:H-pad}];
-    PAL.quads.forEach(function(q,i){
-      var L=layout[i];
-      ctx.textAlign=L.a; ctx.textBaseline=L.b;
-      ctx.font='600 12px '+FZ; ctx.fillStyle=(theme==='light'?q.tl:q.t); ctx.globalAlpha=.9;
-      ctx.fillText(q.e+'  '+q.h,L.x,L.y);
-      ctx.globalAlpha=.55; ctx.font='10.5px '+FZ; ctx.fillStyle=T.sub;
-      ctx.fillText(q.s,L.x,L.y+(L.b==='top'?17:-17));
-      ctx.globalAlpha=1;
-    });
-
-    /* 主轴 */
-    var PAD=52;
-    ctx.strokeStyle=T.axis; ctx.lineWidth=1;
-    ctx.beginPath();
-    ctx.moveTo(W/2,PAD); ctx.lineTo(W/2,H-PAD);
-    ctx.moveTo(PAD,H/2); ctx.lineTo(W-PAD,H/2);
-    ctx.stroke();
-    ctx.fillStyle=T.axisDot;
-    var ah=function(x,y,dir){ ctx.beginPath();
-      if(dir==='up'){ ctx.moveTo(x,y); ctx.lineTo(x-4,y+8); ctx.lineTo(x+4,y+8); }
-      else { ctx.moveTo(x,y); ctx.lineTo(x-8,y-4); ctx.lineTo(x-8,y+4); }
-      ctx.fill(); };
-    ah(W/2,PAD,'up'); ah(W-PAD,H/2,'right');
-
-    ctx.font='600 10.5px '+FZ; ctx.fillStyle=T.label;
-    ctx.textAlign='center'; ctx.textBaseline='bottom'; ctx.fillText('唤醒度 AROUSAL',W/2,PAD-8);
-    ctx.textBaseline='top'; ctx.fillText('平静',W/2,H-PAD+9);
-    ctx.save(); ctx.translate(PAD-10,H/2); ctx.rotate(-Math.PI/2);
-    ctx.textAlign='center'; ctx.textBaseline='bottom'; ctx.fillText('效价 VALENCE',0,0); ctx.restore();
-    ctx.textAlign='left'; ctx.textBaseline='top'; ctx.fillText('消极',PAD,H/2+9);
-    ctx.textAlign='right'; ctx.fillText('积极',W-PAD,H/2+9);
-
-    /* 中性圈 */
-    ctx.strokeStyle=T.neutral; ctx.setLineDash([3,4]);
-    ctx.beginPath(); ctx.arc(W/2,H/2,Math.min(W,H)*0.07,0,7); ctx.stroke(); ctx.setLineDash([]);
-
-    /* 悬停预览 */
-    if(hoverPos && !dragging){
-      var hx=hoverPos.x*W, hy=hoverPos.y*H;
-      ctx.save();
-      ctx.setLineDash([2,5]); ctx.strokeStyle=T.cross; ctx.lineWidth=1;
-      ctx.beginPath(); ctx.moveTo(hx,0); ctx.lineTo(hx,H); ctx.moveTo(0,hy); ctx.lineTo(W,hy); ctx.stroke();
-      ctx.restore();
-      if(!anchor){
-        ctx.strokeStyle=T.crossDot; ctx.lineWidth=1.5;
-        ctx.beginPath(); ctx.arc(hx,hy,7,0,7); ctx.stroke();
+  function samFigure(dim,score){
+    /* 按经典 SAM 小人重绘：方头、块状身体、粗描边；效价看脸，唤醒度看胸口星芒 */
+    var body='M31 8h38v16h15v31H72v21H58V63H42v13H28V55H16V24h15z';
+    var hair='<path d="M31 8h38v7H31z" fill="currentColor" fill-opacity=".14" />';
+    var face='';
+    if(dim==='v'){
+      var tilt=score*1.15;                       /* 眉毛：难过时内高外低，开心时舒展 */
+      var browL='M35 '+(16-tilt)+'l9 '+(tilt*1.5);
+      var browR='M65 '+(16-tilt)+'l-9 '+(tilt*1.5);
+      var eyeR=score<=-3?2.6:(score>=3?2.8:2.2);
+      var mouth;
+      if(score<=-3) mouth='<path d="M39 29 Q50 '+(21+score)+' 61 29" />';
+      else if(score>=3) mouth='<path d="M38 24 Q50 '+(34+score)+' 62 24 Q50 30 38 24z" fill="currentColor" fill-opacity=".18" />';
+      else mouth='<path d="M39 '+(26-Math.abs(score)*0.4)+' Q50 '+(26+score*2.6)+' 61 '+(26-Math.abs(score)*0.4)+'" />';
+      var cheeks=score>=2?'<circle cx="36" cy="24" r="2.6" fill="currentColor" fill-opacity=".16" stroke="none"/><circle cx="64" cy="24" r="2.6" fill="currentColor" fill-opacity=".16" stroke="none"/>':'';
+      var tears=score<=-3?'<path d="M35 22q-2 4 0 6q2-2 0-6M65 22q2 4 0 6q-2-2 0-6" fill="currentColor" fill-opacity=".2" />':'';
+      face='<path d="'+browL+'M'+browR.slice(1)+'" />'
+        +'<ellipse cx="41" cy="20" rx="3.4" ry="3.9" fill="var(--surface)" />'
+        +'<ellipse cx="59" cy="20" rx="3.4" ry="3.9" fill="var(--surface)" />'
+        +'<circle cx="41" cy="20.5" r="'+eyeR+'" fill="currentColor" stroke="none"/>'
+        +'<circle cx="59" cy="20.5" r="'+eyeR+'" fill="currentColor" stroke="none"/>'
+        +'<path d="M50 21v4h-2" />'+cheeks+tears+mouth;
+    }else{
+      var r=2+(score+4)*2.7, cx=50, cy=50, pts=[];
+      for(var i=0;i<16;i++){
+        var ang=Math.PI*i/8, rad=i%2?r*0.42:r;
+        pts.push((cx+Math.cos(ang)*rad).toFixed(1)+','+(cy+Math.sin(ang)*rad).toFixed(1));
       }
-      var hv=hoverPos.x*2-1, ha=(1-hoverPos.y)*2-1;
-      pill(Math.min(W-52,Math.max(52,hx)), Math.max(16,hy-22), fmtV(hv)+' / '+fmtV(ha), T.pillLine, T.pillBg);
+      var eyes;
+      if(score<=-3) eyes='<path d="M36 20q5 3 10 0M54 20q5 3 10 0" />';          /* 闭眼想睡 */
+      else if(score<=-1) eyes='<path d="M36 19h10M54 19h10" />';                    /* 眼皮耷拉 */
+      else eyes='<ellipse cx="41" cy="20" rx="3.4" ry="3.9" fill="var(--surface)" />'
+        +'<ellipse cx="59" cy="20" rx="3.4" ry="3.9" fill="var(--surface)" />'
+        +'<circle cx="41" cy="20.5" r="'+(score>=3?2.8:2.2)+'" fill="currentColor" stroke="none"/>'
+        +'<circle cx="59" cy="20.5" r="'+(score>=3?2.8:2.2)+'" fill="currentColor" stroke="none"/>';
+      var shake=score>=2?'<path d="M12 34q-4 8 0 16M88 34q4 8 0 16'+(score>=4?'M10 28q-5 14 0 28M90 28q5 14 0 28':'')+'" />':'';
+      var zzz=score<=-3?'<path d="M70 8h7l-7 7h7" />':'';
+      face=eyes+'<path d="M50 21v4h-2" /><path d="M43 28h14" />'+zzz+shake
+        +'<polygon points="'+pts.join(' ')+'" fill="currentColor" fill-opacity="'+(0.14+(score+4)*0.085).toFixed(2)+'" />'
+        +(score>=1?'<circle cx="50" cy="50" r="2.2" fill="currentColor" stroke="none"/>':'');
     }
-
-    /* 锚点 */
-    if(anchor){
-      var px=anchor.x*W, py=anchor.y*H;
-      ctx.save();
-      ctx.setLineDash([5,4]); ctx.strokeStyle=T.anchorLine; ctx.lineWidth=1;
-      ctx.beginPath(); ctx.moveTo(px,py); ctx.lineTo(px,H/2); ctx.moveTo(px,py); ctx.lineTo(W/2,py); ctx.stroke();
-      ctx.setLineDash([]);
-
-      ctx.fillStyle='rgba(139,92,246,.35)';
-      ctx.beginPath(); ctx.arc(px,H/2,3.4,0,7); ctx.fill();
-      ctx.beginPath(); ctx.arc(W/2,py,3.4,0,7); ctx.fill();
-
-      var av=anchor.x*2-1, aa=(1-anchor.y)*2-1;
-      pill(px, H/2 + (py<H/2?15:-15), fmtV(av), T.anchorTxt, T.pillBg);
-      pill(W/2 + (px<W/2?-30:30), py, fmtV(aa), T.anchorTxt, T.pillBg);
-
-      var pulse=(performance.now()%2200)/2200, pr=11+pulse*14;
-      ctx.strokeStyle='rgba(139,92,246,'+(0.42*(1-pulse)).toFixed(3)+')'; ctx.lineWidth=2;
-      ctx.beginPath(); ctx.arc(px,py,pr,0,7); ctx.stroke();
-
-      ctx.shadowColor='rgba(139,92,246,.95)'; ctx.shadowBlur=22;
-      ctx.fillStyle='#8b5cf6'; ctx.beginPath(); ctx.arc(px,py,8,0,7); ctx.fill();
-      ctx.shadowBlur=0;
-      ctx.strokeStyle='#fff'; ctx.lineWidth=2; ctx.beginPath(); ctx.arc(px,py,8,0,7); ctx.stroke();
-      ctx.restore();
-    }
-
-    /* 边框 */
-    ctx.strokeStyle=T.border; ctx.lineWidth=1; rr(.5,.5,W-1,H-1,19); ctx.stroke();
+    return '<svg viewBox="0 0 100 84" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">'
+      +'<path d="'+body+'" fill="var(--surface)" />'+hair+face+'</g></svg>';
   }
-  (function tick(){
-    if(anchor && !document.hidden) drawVA();
-    requestAnimationFrame(tick);
+  function samRow(dim,title,desc,leftWord,rightWord){
+    var sel=samSel[dim], btns='';
+    for(var score=-4;score<=4;score++){
+      var word=SAM_WORDS[dim][String(score)]||'';
+      btns+='<button type="button" class="va-sam-btn'+(sel===score?' on':'')+'" data-dim="'+dim+'" data-score="'+score+'" '
+        +'aria-pressed="'+(sel===score)+'" aria-label="'+title+' '+fmtScore(score)+(word?' '+word:'')+'">'
+        +samFigure(dim,score)
+        +'<span class="va-sam-score">'+fmtScore(score)+'</span>'
+        +'<span class="va-sam-word">'+word+'</span></button>';
+    }
+    return '<div class="va-sam-row"><div class="va-sam-head"><b>'+title+'</b><span>'+desc+'</span>'
+      +'<em>'+(sel==null?'还没选':'已选 '+fmtScore(sel))+'</em></div>'
+      +'<div class="va-sam-grid">'+btns+'</div></div>';
+  }
+  function scoreMode(){ return store.settings.scoreMode==='canvas'?'canvas':'sam'; }
+  function renderScoreMode(){
+    var m=scoreMode();
+    $('vaSam').hidden=m!=='sam';
+    $('vaCanvasWrap').hidden=m!=='canvas';
+    $('vaModeSam').classList.toggle('on',m==='sam');
+    $('vaModeCanvas').classList.toggle('on',m==='canvas');
+    if(m==='canvas') drawCanvas2();
+  }
+  function setScoreMode(m){
+    store.settings.scoreMode=m; save(); renderScoreMode(); updateReadouts();
+    toast(m==='sam'?'已切换：SAM 小人图两行打分':'已切换：二维画布点位置打分');
+  }
+  $('vaModeSam').addEventListener('click',function(){ setScoreMode('sam'); });
+  $('vaModeCanvas').addEventListener('click',function(){ setScoreMode('canvas'); });
+  function renderPerimeter(){
+    var left=$('vaPeriLeft'), bottom=$('vaPeriBottom');
+    if(!left||left.dataset.done) return;
+    var col='', row='';
+    for(var a=4;a>=-4;a--) col+=samFigure('a',a);
+    for(var v=-4;v<=4;v++) row+=samFigure('v',v);
+    left.innerHTML=col; bottom.innerHTML=row;
+    left.dataset.done='1';
+  }
+  function drawCanvas2(){
+    renderPerimeter();
+    var cv=$('vaCanvas2'); if(!cv) return;
+    var rect=cv.getBoundingClientRect(); if(rect.width<10) return;
+    var dpr=window.devicePixelRatio||1, W=rect.width, H=rect.height;
+    cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr);
+    var c=cv.getContext('2d'); c.setTransform(dpr,0,0,dpr,0,0);
+    var dark=theme==='dark';
+    c.fillStyle=dark?'#0d1220':'#ffffff'; c.fillRect(0,0,W,H);
+    var pad=44, iw=W-pad*2, ih=H-pad*2;
+    var quads=[['rgba(244,114,182,.20)','😖 紧张不安'],['rgba(251,191,36,.24)','🤩 开心激动'],['rgba(96,165,250,.20)','😢 忧伤平静'],['rgba(52,211,153,.20)','😌 开心放松']];
+    quads.forEach(function(q,i){
+      c.fillStyle=q[0];
+      c.fillRect(pad+(i%2)*iw/2,pad+Math.floor(i/2)*ih/2,iw/2,ih/2);
+      c.fillStyle=dark?'rgba(255,255,255,.55)':'rgba(15,23,42,.5)';
+      c.font='600 13px sans-serif'; c.textAlign='center';
+      c.fillText(q[1],pad+(i%2)*iw/2+iw/4,pad+Math.floor(i/2)*ih/2+24);
+    });
+    c.strokeStyle=dark?'rgba(255,255,255,.10)':'rgba(15,23,42,.10)'; c.lineWidth=1;
+    c.fillStyle=dark?'rgba(255,255,255,.55)':'rgba(15,23,42,.55)';
+    c.font='11px sans-serif';
+    for(var i=-4;i<=4;i++){
+      var x=pad+(i+4)/8*iw, y=pad+(4-i)/8*ih;
+      c.beginPath(); c.moveTo(x,pad); c.lineTo(x,pad+ih); c.stroke();
+      c.beginPath(); c.moveTo(pad,y); c.lineTo(pad+iw,y); c.stroke();
+      c.textAlign='center'; c.fillText((i>0?'+':'')+i,x,H-pad+18);
+      c.textAlign='right'; c.fillText((i>0?'+':'')+i,pad-8,y+4);
+    }
+    c.strokeStyle=dark?'rgba(255,255,255,.4)':'rgba(15,23,42,.4)'; c.lineWidth=1.5;
+    c.beginPath(); c.moveTo(pad+iw/2,pad); c.lineTo(pad+iw/2,pad+ih); c.stroke();
+    c.beginPath(); c.moveTo(pad,pad+ih/2); c.lineTo(pad+iw,pad+ih/2); c.stroke();
+    c.font='700 13px sans-serif'; c.fillStyle=dark?'#e2e8f0':'#0f172a';
+    c.textAlign='left'; c.fillText('难受',pad,pad-14);
+    c.textAlign='right'; c.fillText('开心',pad+iw,pad-14);
+    c.textAlign='center'; c.fillText('激动',pad+iw/2,pad-14);
+    c.fillText('平静',pad+iw/2,H-8);
+    c.fillText('效价',pad+iw/2,H-pad+34);
+    var read=$('vaCanvasRead');
+    if(samSel.v!=null&&samSel.a!=null){
+      var px=pad+(samSel.v+4)/8*iw, py=pad+(4-samSel.a)/8*ih;
+      c.strokeStyle='rgba(249,115,22,.6)'; c.setLineDash([5,4]); c.lineWidth=1;
+      c.beginPath(); c.moveTo(px,pad+ih/2); c.lineTo(px,py); c.lineTo(pad+iw/2,py); c.stroke(); c.setLineDash([]);
+      c.shadowColor='rgba(249,115,22,.8)'; c.shadowBlur=18; c.fillStyle='#f97316'; c.beginPath(); c.arc(px,py,10,0,7); c.fill(); c.shadowBlur=0;
+      c.strokeStyle='#fff'; c.lineWidth=2.5; c.beginPath(); c.arc(px,py,9,0,7); c.stroke();
+      if(read) read.innerHTML='当前分数：效价 <b>'+fmtScore(samSel.v)+'</b>，唤醒度 <b>'+fmtScore(samSel.a)+'</b>（可拖动修改）';
+    }else if(read) read.textContent='还没点：点一下图上任意位置打分';
+  }
+  function canvasPick(e){
+    var cv=$('vaCanvas2'), rect=cv.getBoundingClientRect(), pad=44;
+    var iw=rect.width-pad*2, ih=rect.height-pad*2;
+    var fx=Math.min(1,Math.max(0,(e.clientX-rect.left-pad)/iw));
+    var fy=Math.min(1,Math.max(0,(e.clientY-rect.top-pad)/ih));
+    return {v:+(fx*8-4).toFixed(1),a:+((1-fy)*8-4).toFixed(1)};
+  }
+  function setCanvasScore(pt){
+    if(!cur){ toast('先添加并选择一首音频'); return; }
+    if(!ensureAnnotator()){ toast('请先填写姓名：记录按姓名隔离保存','bad'); P.name.focus(); return; }
+    if((samSel.v!==pt.v||samSel.a!==pt.a) && !confirmEditChange()) return;
+    samSel={v:pt.v,a:pt.a}; anchor=scoreToAnchor();
+    anchors[cur.id]=anchor; saveDraft();
+    if(isDemo(cur) && demoCheckedId===cur.id){ demoCheckedId=null; demoFeedback=''; renderNow(); }
+    drawCanvas2(); updateReadouts();
+  }
+  (function(){
+    var cv=$('vaCanvas2'), drag=false;
+    cv.addEventListener('pointerdown',function(e){ e.preventDefault(); drag=true; try{cv.setPointerCapture(e.pointerId);}catch(_){} setCanvasScore(canvasPick(e)); });
+    cv.addEventListener('pointermove',function(e){ if(drag) setCanvasScore(canvasPick(e)); });
+    cv.addEventListener('pointerup',function(){ drag=false; });
   })();
-
-  function evPos(e){
-    var r=cv.getBoundingClientRect();
-    return { x:clamp((e.clientX-r.left)/r.width), y:clamp((e.clientY-r.top)/r.height) };
+  /* 窗口缩放后重绘画布：否则画布底图还是旧尺寸，会发虚、锚点错位 */
+  window.addEventListener('resize',function(){ if(scoreMode()==='canvas') drawCanvas2(); });
+  function renderSAM(){
+    var box=$('vaSam'); if(!box) return;
+    box.innerHTML='<div class="va-sam-intro">听完选<b>两个小人</b>：第一行看<b>开心还是难过</b>，第二行看<b>平静还是激动</b>。中间 <b>0 = 没什么感觉</b>。</div>'
+      +samRow('v','第一行 · 效价','这首歌听起来开心还是难过？看小人的脸','很难受','很开心')
+      +samRow('a','第二行 · 唤醒度','这首歌听起来平静还是激动？看小人肚子里的星星，越大越激动','很平静','很激动');
   }
-  function setAnchor(p){
-    anchor=p; if(cur){ anchors[cur.id]=anchor; saveDraft(); }
-    updateReadouts(); drawVA();
+  function setSam(dim,score){
+    if(!cur){ toast('先添加并选择一首音频'); return; }
+    if(!ensureAnnotator()){ toast('请先填写姓名：记录按姓名隔离保存','bad'); P.name.focus(); return; }
+    if(samSel[dim]!==score && !confirmEditChange()) return;
+    samSel[dim]=score; anchor=scoreToAnchor();
+    anchors[cur.id]=anchor; saveDraft();
+    if(isDemo(cur) && demoCheckedId===cur.id){ demoCheckedId=null; demoFeedback=''; renderNow(); }
+    renderSAM(); updateReadouts();
   }
-/* 已打分的歌再碰打分区（点画布 / 拖动 / 键盘微调 / Likert）：第一次先弹"是否更新评分"（防误触覆盖），确认后本次内不再打扰。
-   editingId 为空时也查一次记录——刚保存完还停在原曲（如曲库已全部标完没跳走）时，误触同样要拦 */
+  $('vaSam').addEventListener('click',function(e){
+    var b=e.target.closest('.va-sam-btn'); if(!b) return;
+    setSam(b.dataset.dim,+b.dataset.score);
+  });
   var editWarned=false;
   function confirmEditChange(){
     if(!cur||editWarned) return true;
-    var r=editingId?recById(editingId):myRec(cur.id);
+    var r=editingId?recById(editingId):myRec(cur);
     if(!r) return true;
-    if(!confirm('⚠ 这首歌已有评分（V='+fmtV(r.valence)+' A='+fmtV(r.arousal)+'）\n\n'
+    if(!confirm('⚠ 这首歌已有评分（效价 '+fmtScore(r.valence)+'，唤醒度 '+fmtScore(r.arousal)+'）\n\n'
       +'继续操作会修改这条评分，保存后覆盖原评分。\n\n「确定」= 我是有意修改\n「取消」= 保持原评分不变')) return false;
     editingId=r.record_id; editWarned=true; return true;
   }
-  cv.addEventListener('pointerdown',function(e){
-    if(!tracks.length) return;
-    if(!confirmEditChange()) return;
-    e.preventDefault(); setAnchor(evPos(e)); dragging=true;
-    try{ cv.setPointerCapture(e.pointerId); }catch(_){}
-  });
-  cv.addEventListener('pointermove',function(e){
-    hoverPos=evPos(e);
-    if(dragging) setAnchor(hoverPos); else drawVA();
-  });
-  cv.addEventListener('pointerup',function(){ dragging=false; });
-  cv.addEventListener('pointerleave',function(){ hoverPos=null; drawVA(); });
   function nudge(dx,dy){
-    if(!confirmEditChange()) return;
-    if(!anchor) anchor={x:0.5,y:0.5};
-    setAnchor({x:clamp(anchor.x+dx),y:clamp(anchor.y+dy)});
+    if(!cur) return;
+    if(dx) setSam('v',Math.max(-4,Math.min(4,(samSel.v==null?0:samSel.v)+(dx>0?1:-1))));
+    if(dy) setSam('a',Math.max(-4,Math.min(4,(samSel.a==null?0:samSel.a)+(dy<0?1:-1))));
   }
+  function drawVA(){ renderSAM(); }
+  function fitCanvas(){ root.style.setProperty('--canvas-w','980px'); }
 
   /* ---------- 读数（状态文字已移入标题标签行，这里只管按钮） ---------- */
   function updateReadouts(){
     var btn=$('vaSave'), miss=missing();
+    if(isDemo(cur)){
+      var demos=tracks.filter(function(t){ return t.demo; }), last=demos.indexOf(cur)===demos.length-1;
+      btn.disabled=false; btn.classList.remove('edit');
+      btn.classList.toggle('pending',samSel.v==null||samSel.a==null);
+      btn.innerHTML=(samSel.v==null||samSel.a==null)?'先选两个小人（示范样本） <kbd>S</kbd>'
+        :(demoCheckedId===cur.id?(last?(formalTracks().length?'开始正式打分':'示范练完啦，导入正式音频开始'):'下一首示范')+' <kbd>S</kbd>'
+        :'保存示范样本，看参考位置 <kbd>S</kbd>');
+      $('vaCancelEdit').hidden=true;
+      $('vaClearAnchor').disabled=samSel.v==null&&samSel.a==null;
+      $('vaSkip').textContent=last?'跳过示范':'下一首示范';
+      return;
+    }
+    $('vaSkip').textContent='跳过此曲';
     btn.disabled=!cur;
     btn.classList.toggle('edit',!!editingId);
     btn.classList.toggle('pending',!!cur && miss.length>0);   /* 未完成 → 浅灰态；可保存 → 白底描边 */
     btn.innerHTML=(editingId?'更新这条标注':(miss.length?('还差：'+miss.join('、')):'保存并下一条'))+' <kbd>S</kbd>';
     $('vaCancelEdit').hidden=!editingId;
-    $('vaClearAnchor').disabled=!anchor;
+    $('vaClearAnchor').disabled=samSel.v==null&&samSel.a==null;
   }
-  function recById(id){ for(var i=0;i<store.records.length;i++) if(store.records[i].record_id===id) return store.records[i]; return null; }
+  function recById(id){ var n=myName(); if(!n) return null; for(var i=0;i<store.records.length;i++) if(store.records[i].record_id===id && store.records[i].annotator_name===n) return store.records[i]; return null; }
 
   /* ---------- 渲染 ---------- */
   function renderNow(){
-    var title=$('vaNowTitle');
-    if(!cur){ title.textContent='导入音频后开始标注'; title.classList.add('placeholder'); $('vaNowChips').innerHTML=''; return; }
+    var title=$('vaNowTitle'), guide=$('vaDemoGuide');
+    if(!cur){ title.textContent='导入音频后开始标注'; title.classList.add('placeholder'); $('vaNowChips').innerHTML=''; guide.hidden=true; $('vaFix').hidden=true; return; }
+    if(isDemo(cur)){
+      title.classList.remove('placeholder');
+      title.textContent='🧪 示范样本：'+cur.demoLabel;
+      $('vaNowChips').innerHTML='<span class="va-chip warn">示范样本 · 计入记录和进度 · 导出带 is_demo 标记</span>';
+      guide.hidden=false; $('vaFix').hidden=true;
+      guide.innerHTML='<b>先这样练：</b>① 点播放听这首示范；② 第一行按开心还是难过选一个小人；'
+        +'③ 第二行按平静还是激动选一个小人；④ 点下方按钮看参考分数。<br>'
+        +cur.demoGuide+'<br><span class="va-demoref">参考范围：效价 '+fmtScore(cur.refV[0])+'～'+fmtScore(cur.refV[1])
+        +'，唤醒度 '+fmtScore(cur.refA[0])+'～'+fmtScore(cur.refA[1])+'。这只是示范，没有标准答案，正式打分按你自己的感受。</span>'
+        +(demoFeedback?'<br><b>'+demoFeedback+'</b>':'');
+      return;
+    }
+    guide.hidden=true; $('vaFix').hidden=true;
     title.classList.remove('placeholder');
-    title.textContent=cur.name.replace(/\.[a-z0-9]+$/i,'');
+    /* 打分界面只显示重排后的序号，不显示歌名/国家/曲风/情绪，避免先入为主 */
+    title.textContent='歌曲 '+(formalTracks().indexOf(cur)+1);
     /* 标题下只留三个标签：收听进度 / 播放次数 / 第几条——其余信息一律不显示 */
-    var st=+store.settings.strict||0, hr=heard[cur.id]||0, mr=myRec(cur.id);
-    var html=(mr?'<span class="va-chip ok">✓ 已评分 V'+fmtV(mr.valence)+' A'+fmtV(mr.arousal)+'</span>':'')
+    var st=0.8, hr=heardRatio(cur), mr=myRec(cur);
+    var html=(mr?'<span class="va-chip ok">✓ 已评分 V'+fmtScore(mr.valence)+' A'+fmtScore(mr.arousal)+'</span>':'')
       +'<span class="va-chip '+(st>0&&hr<st?'warn':'ok')+'">🎧 已听 '+Math.round(hr*100)+'%'
       +(st>0?(hr>=st?' ✓':' · 需满 '+Math.round(st*100)+'%'):'')+'</span>';
     html+='<span class="va-chip">▶ 播放 <b>'+(cur.plays||0)+'</b> 次</span>';
-    html+='<span class="va-chip">第 <b>'+(curIndex+1)+'/'+tracks.length+'</b></span>';
+    html+='<span class="va-chip">第 <b>'+(formalTracks().indexOf(cur)+1)+'/'+formalTracks().length+'</b></span>';
     $('vaNowChips').innerHTML=html;
   }
   function visibleTracks(){
     return tracks.map(function(t,i){ return {t:t,i:i}; }).filter(function(o){
+      if(o.t.demo) return filter==='all'||(filter==='done'&&annotatedByMe(o.t))||(filter==='todo'&&!annotatedByMe(o.t));
       if(filter==='todo') return !annotatedByMe(o.t);
       if(filter==='done') return annotatedByMe(o.t);
       return true;
     });
   }
   function renderPlaylist(){
-    $('vaPlCount').textContent=tracks.length;
+    $('vaPlCount').textContent=formalTracks().length;
     var el=$('vaPlaylist'), list=visibleTracks();
     if(!tracks.length){
-      el.innerHTML='<div class="va-empty"><b>🎵</b>还没有音频<br>点上方「＋ 添加音频文件」或拖文件进窗口<br>也可以先随便点几首示例熟悉流程</div>';
+      el.innerHTML='<div class="va-empty"><b>🎵</b>还没有音频<br>先点上方「先练一遍」听 3 首示范歌曲<br>再添加正式音频文件开始打分</div>';
       return;
     }
     if(!list.length){
@@ -1560,84 +1732,97 @@ select.va-mini{padding:5px 4px;}
       return;
     }
     el.innerHTML=list.map(function(o){
-      var t=o.t, m=effMeta(t), done=annotatedByMe(t), rt=ratersOf(t.id), r=myRec(t.id);
-      var bits=[m.country,m.style,m.track?('曲'+m.track):'',m.segment?('段'+m.segment):''].filter(Boolean).join(' · ');
-      var mine=r?(' · 我 V'+fmtV(r.valence)+' A'+fmtV(r.arousal)):'';
+      var t=o.t, m=effMeta(t), done=annotatedByMe(t), r=myRec(t);
+      var bits=t.demo?(r?('✅ 样本已保存 · 效价 '+fmtScore(r.valence)+' / 唤醒 '+fmtScore(r.arousal)):'示范样本 · 保存后计入记录和进度'):(done?'已完成':'待标注');
+      var mine=r?(' · 我 V'+fmtScore(r.valence)+' A'+fmtScore(r.arousal)):'';
+      var formalNo=t.demo?'🧪':String(formalTracks().indexOf(t)+1);
       return '<div class="va-item'+(o.i===curIndex?' cur':'')+(done?' done':'')+'" data-id="'+esc(t.id)+'">'
-        +'<div class="va-itemname"><i>'+esc(String(o.i+1))+'. </i>'+esc(t.name.replace(/\.[a-z0-9]+$/i,''))+'</div>'
-        +'<div class="va-itemmeta">'+esc(bits||'字段未识别，可在中下方手动修正')+esc(' · ▶'+(t.plays||0)+(rt?' · 👥'+rt+'人':'')+mine)+'</div>'
-        +(done?'<span class="va-badge">✓</span>':'')
-        +'<button class="va-del" type="button" title="移出曲库（不动电脑文件，不删已存分数）">✕</button></div>';
+        +'<div class="va-itemname">'+esc(t.demo?t.name.replace(/\.[a-z0-9]+$/i,''):('歌曲 '+formalNo))+'</div>'
+        +'<div class="va-itemmeta">'+esc(bits)+esc(' · ▶'+(t.plays||0)+mine)+'</div>'
+        +(done?'<span class="va-badge">✓</span>':(t.demo?'<span class="va-badge">样</span>':''))+'</div>';
     }).join('');
     var c=el.querySelector('.cur'); if(c) c.scrollIntoView({block:'nearest'});
   }
   $('vaPlaylist').addEventListener('click',function(e){
-    var del=e.target.closest('.va-del');
-    if(del){ removeTrack(del.closest('.va-item').dataset.id); return; }
     var it=e.target.closest('.va-item'); if(!it) return;
     var i=tracks.findIndex(function(t){ return t.id===it.dataset.id; });
     if(i>=0) selectTrack(i);   /* 重复打分确认在 selectTrack 内统一处理 */
   });
   function updateStats(){
-    var total=store.records.length;
-    var mine=store.records.filter(function(r){ return r.annotator_name===myName(); }).length;
-    var done=tracks.filter(annotatedByMe).length;
-    var todo=tracks.length-done;
-    var heard=tracks.filter(function(t){ return (t.plays||0)>0; }).length;
-    var pct=tracks.length?Math.round(done/tracks.length*100):0;
+    var mine=myRecords().length, formal=tracks;
+    var done=formal.filter(annotatedByMe).length;
+    var todo=formal.length-done;
+    var heard=formal.filter(function(t){ return (t.plays||0)>0; }).length;
+    var pct=formal.length?Math.round(done/formal.length*100):0;
 
-    $('vaTopStats').innerHTML='<span>曲库 <b>'+tracks.length+'</b></span><span>我的记录 <b>'+mine+'</b></span><span>总记录 <b>'+total+'</b></span><span>标注人 <b>'+esc(myName())+'</b></span>';
+    $('vaTopStats').innerHTML='<span>曲库 <b>'+formal.length+'</b></span><span>我的记录 <b>'+mine+'</b></span><span>标注人 <b>'+esc(myName()||'未填姓名')+'</b></span>';
     $('vaRailFill').style.width=pct+'%';
     $('vaRailText').textContent=pct+'%';
     $('vaWhoTag').textContent=store.profile.name?('标注人 '+store.profile.name):'未填姓名';
+    var demoTotal=tracks.filter(function(t){ return t.demo; }).length;
+    var demoFinished=tracks.filter(function(t){ return t.demo&&annotatedByMe(t); }).length;
     $('vaStats').innerHTML=
-      '<div class="va-stat acc"><span>已完成</span><b>'+done+'</b></div>'+
+      '<div class="va-stat acc"><span>已完成（含样本）</span><b>'+done+'</b></div>'+
       '<div class="va-stat"><span>待标注</span><b>'+todo+'</b></div>'+
       '<div class="va-stat"><span>我的记录</span><b>'+mine+'</b></div>'+
-      '<div class="va-stat good"><span>已听过</span><b>'+heard+'</b></div>';
-    $('vaFootStats').textContent='完成 '+done+'/'+tracks.length+' · 待标 '+todo+' 首';
+      '<div class="va-stat good"><span>已听过</span><b>'+heard+'</b></div>'+
+      (demoTotal?'<div class="va-stat good" style="grid-column:1/-1"><span>🧪 示范样本（计入数据，带标记）</span><b>'+demoFinished+' / '+demoTotal+' 已完成</b></div>':'');
+    $('vaFootStats').textContent='完成 '+done+'/'+formal.length+' · 待标 '+todo+' 首';
     $('vaRecBtn').innerHTML='🗂 我的记录'+(mine?' '+mine:'');
     renderSafety();
   }
   /* ---------- 数据安全面板：本机存了多少、上次导出、有没有没保存的 ---------- */
-  function draftCount(){ var n=0; for(var k in store.drafts){ if(store.drafts[k]&&store.drafts[k].x!=null) n++; } return n; }
-  function lastRecordTime(){ var t=0; store.records.forEach(function(r){ var s=Date.parse(r.updated_at||r.saved_at||0)||0; if(s>t) t=s; }); return t; }
-  function hasUnsavedWork(){ return draftCount()>0 || (store.records.length>0 && lastRecordTime()>(store.lastExportAt||0)); }
+  function draftCount(){ var d=myDrafts(), n=0; for(var k in d){ if(d[k]&&d[k].x!=null) n++; } return n; }
+  function lastRecordTime(){ var t=0; myRecords().forEach(function(r){ var s=Date.parse(r.updated_at||r.saved_at||0)||0; if(s>t) t=s; }); return t; }
+  function myLastExport(){ return hasName()?(store.lastExportBy[myName()]||0):0; }
+  function hasUnsavedWork(){ return draftCount()>0 || (myRecords().length>0 && lastRecordTime()>myLastExport()); }
   function renderSafety(){
     var box=$('vaSafety'); if(!box) return;
-    var n=store.records.length, ex=store.lastExportAt||0, dc=draftCount(), dirty=hasUnsavedWork();
+    var n=myRecords().length, ex=myLastExport(), dc=draftCount(), dirty=hasUnsavedWork();
     var when=ex?recTime(new Date(ex).toISOString()):'从未导出';
     box.className='va-safety'+(dirty?' warn':'');
-    box.innerHTML='<div>'+(dirty?'⚠':'🛡')+' 本机已存 <b>'+n+'</b> 条记录'+(dc?(' · <b>'+dc+'</b> 首打了分还没保存'):'')+'</div>'
-      +'<div>上次导出：<b>'+when+'</b>'+(n&&dirty?'（有数据还没导出）':'')+'</div>'
-      +'<button class="va-btn tiny block" id="vaExportNow" type="button">⬇ 立即导出 CSV</button>';
+    box.innerHTML='<div>'+(dirty?'⚠':'🛡')+' 我的记录已存 <b>'+n+'</b> 条'+(dc?(' · <b>'+dc+'</b> 首打了分还没保存'):'')+'</div>'
+      +'<div>我上次导出：<b>'+when+'</b>'+(n&&dirty?'（有数据还没导出）':'')+'</div>'
+      +'<button class="va-btn tiny block" id="vaExportNow" type="button">⬇ 立即导出我的 CSV</button>';
   }
-  $('vaSafety').addEventListener('click',function(e){ if(e.target.closest('#vaExportNow')) expCsv(false); });
+  $('vaSafety').addEventListener('click',function(e){ if(e.target.closest('#vaExportNow')) expCsv(); });
   /* 关页面 / 关标签前提醒：还有没保存的打分，或有新记录没导出 */
   window.addEventListener('beforeunload',function(e){ if(hasUnsavedWork()){ e.preventDefault(); e.returnValue=''; } });
-  function refresh(){ renderNow(); renderPlaylist(); updateStats(); updateReadouts(); renderLikert(); renderRecords(); fitCanvas(); drawVA(); }
+  function refresh(){ renderNow(); renderPlaylist(); updateStats(); renderSAM(); renderScoreMode(); updateReadouts(); renderLikert(); renderRecords(); fitCanvas(); }
 
   /* ---------- 保存 / 更新 ---------- */
   function saveAndNext(){
     if(!cur) return;
-    if(!anchor){ toast('先在 VA 图里点一下情感位置','bad'); return; }
+    var demoSave=null;
+    if(isDemo(cur)){
+      if(demoCheckedId===cur.id && myRec(cur) && samSel.v==null && samSel.a==null){ nextDemoOrFormal(); return; }
+      if(samSel.v==null||samSel.a==null){ toast(scoreMode()==='canvas'?'先在画布上点一下':'两行都要选一个小人','bad'); return; }
+      var dv0=samSel.v, da0=samSel.a;
+      demoSave={id:cur.id,v:dv0,a:da0,inRef:dv0>=cur.refV[0]&&dv0<=cur.refV[1]&&da0>=cur.refA[0]&&da0<=cur.refA[1]};
+    }
+    if(!ensureAnnotator()){ toast('请先填写姓名：记录按姓名隔离保存','bad'); P.name.focus(); return; }
+    if(samSel.v==null||samSel.a==null){ toast(scoreMode()==='canvas'?'先在画布上点一下':'两行都要选一个小人','bad'); return; }
     var miss=missing();
     if(miss.length){
       var di=dims().findIndex(function(d){ return lk[d.key]==null; });
       if(di>=0) activeDim=di;
       renderLikert(); toast('还没完成：'+miss.join('、'),'bad'); return;
     }
-    var st=+store.settings.strict||0, hr=heard[cur.id]||0;
+    var st=isDemo(cur)?0:0.8, hr=heardRatio(cur);
     if(st>0 && hr<st){ toast('请先听完 '+Math.round(st*100)+'% 再打分（当前 '+Math.round(hr*100)+'%）','bad'); return; }
 
     /* 防重复：这首歌我已打过分的，一律转成"更新原记录"，任何路径都不会新增第二条 */
-    if(!editingId){ var ex=myRec(cur.id); if(ex) editingId=ex.record_id; }
+    if(!editingId){ var ex=myRec(cur); if(ex) editingId=ex.record_id; }
     var sp=store.profile.stress||{};
     var m=effMeta(cur), now=new Date().toISOString();
     var vals={
       audio_id:cur.id, file_name:cur.name,
+      annotator_name:myName(), annotator_age:store.profile.age||'', annotator_gender:store.profile.gender||'',
+      annotator_hometown:store.profile.hometown||'', annotator_mbti:store.profile.mbti||'',
+      annotator_instrument:store.profile.instrument||'', annotator_listen:store.profile.listen||'',
+      annotator_styles:myStyles().join('/'),
       country:m.country, style:m.style, track_no:m.track, segment_no:m.segment, lyric_no:m.lyric, source:m.source,
-      valence:+(anchor.x*2-1).toFixed(4), arousal:+((1-anchor.y)*2-1).toFixed(4),
+      valence:+samSel.v.toFixed(2), arousal:+samSel.a.toFixed(2), score_scale:'-4..4', score_mode:scoreMode(), is_demo:isDemo(cur)?1:0,
       x:+anchor.x.toFixed(4), y:+anchor.y.toFixed(4),
       likert:JSON.parse(JSON.stringify(lk)), heard_ratio:+hr.toFixed(3),
       play_count:cur.plays||0, elapsed_ms:Math.round(performance.now()-trackStartAt),
@@ -1646,76 +1831,59 @@ select.va-mini{padding:5px 4px;}
       saved_at:now
     };
     var wasUpdate=false, bigDiff=false;
+    var savedRec=null;
     if(editingId && recById(editingId)){
       var r=recById(editingId);
       var dv=Math.abs(r.valence-vals.valence), da=Math.abs(r.arousal-vals.arousal);
+      var firstSaved=r.first_saved_at||r.saved_at;
       Object.assign(r,vals);
-      r.updated_at=now;
-      if(!r.first_saved_at) r.first_saved_at=r.saved_at;
-      wasUpdate=true; bigDiff=(dv>0.5||da>0.5);
+      r.first_saved_at=firstSaved; r.updated_at=now; savedRec=r;
+      wasUpdate=true; bigDiff=(dv>2||da>2);
     }else{
       var rec=Object.assign({
         record_id:'R-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,6),
-        annotator_name:myName(), annotator_age:store.profile.age||'', annotator_gender:store.profile.gender||'',
-        annotator_hometown:store.profile.hometown||'', annotator_mbti:store.profile.mbti||'',
-        annotator_instrument:store.profile.instrument||'', annotator_listen:store.profile.listen||'',
-        annotator_styles:myStyles().join('/'),
         user_agent:navigator.userAgent
       },vals);
-      store.records.push(rec);
-      pushRemote(rec).then(function(ok){
-        if(!ok && (store.settings.apiUrl||'').trim()){ store.queue.push(rec); save(); renderSync(); }
-      });
+      store.records.push(rec); savedRec=rec;
     }
+    pushRecord(savedRec);
     save();
     var btn=$('vaSave'); btn.classList.add('flash'); setTimeout(function(){ btn.classList.remove('flash'); },520);
-    delete anchors[cur.id]; delete store.drafts[cur.id];
-    anchor=null; lk={}; activeDim=0; editingId=null;
+    delete anchors[cur.id]; delete myDrafts()[cur.id];
+    anchor=null; samSel={v:null,a:null}; lk={}; activeDim=0; editingId=null;
+    if(demoSave){
+      demoCheckedId=demoSave.id; demoDone[demoSave.id]={v:demoSave.v,a:demoSave.a};
+      demoFeedback='样本已保存：效价 '+fmtScore(demoSave.v)+'、唤醒度 '+fmtScore(demoSave.a)+'，已计入记录和进度。'+(demoSave.inRef?'✅ 很接近参考范围。':'和参考范围有点距离，没关系。');
+      refresh();
+      toast('✅ 示范样本已保存，右边进度已更新','ok');
+      return;
+    }
     if(nextTrack()){
       /* 更新旧评分给出明确文字反馈；新打分仍是绿闪+自动跳下一首 */
       if(wasUpdate) toast(bigDiff?'✅ 这条数据已更新（⚠ 与上次差别较大，已记下修改时间）':'✅ 这条数据已更新','ok');
       return;
     }
     /* 曲库已全部标完、没有下一首可跳：留在本曲，把刚保存的分数重新显示在画布上，
-       免得画布被清空后看起来像"没保存、没反应"；按钮回到"更新这条标注"，曲目标 ✓ */
-    var saved=myRec(cur.id);
-    if(saved){ editingId=saved.record_id; anchor={x:saved.x,y:saved.y}; anchors[cur.id]=anchor;
+       免得小人选择被清空后看起来像"没保存、没反应"；按钮回到"更新这条标注"，曲目标 ✓ */
+    var saved=myRec(cur);
+    if(saved){ editingId=saved.record_id; anchor={x:saved.x,y:saved.y}; anchors[cur.id]=anchor; syncSamFromAnchor();
       lk=saved.likert?JSON.parse(JSON.stringify(saved.likert)):{}; }
     editWarned=false;
     refresh();
-    toast((wasUpdate?'✅ 这条数据已更新！':'✅ 已保存！')+'曲库 '+tracks.length+' 首已全部标注完成，当前这首是最后一条','ok');
+    toast((wasUpdate?'✅ 这条数据已更新！':'✅ 已保存！')+'曲库 '+formalTracks().length+' 首已全部标注完成，当前这首是最后一条','ok');
   }
   $('vaSave').addEventListener('click',saveAndNext);
   $('vaClearAnchor').addEventListener('click',function(){
     if(!cur) return;
-    if(!confirm('确定清除这个打分？\n\n只是清掉画布上的位置，需要重新点一次；\n已保存过的记录不受影响（若正在编辑，记录会还原成原来的分数）。')) return;
-    delete anchors[cur.id]; anchor=null; editingId=null; saveDraft();
-    updateReadouts(); drawVA(); toast('已清除这个打分');
+    if(!confirm('确定清除这个打分？\n\n只是清掉两个小人的选择，需要重新选；\n已保存过的记录不受影响。')) return;
+    delete anchors[cur.id]; anchor=null; samSel={v:null,a:null}; editingId=null; saveDraft();
+    renderSAM(); drawCanvas2(); updateReadouts(); toast('已清除这个打分');
   });
   $('vaSkip').addEventListener('click',function(){ nextTrack(); });
   $('vaCancelEdit').addEventListener('click',function(){
     var r=editingId&&recById(editingId);
-    if(r){ anchors[cur.id]={x:r.x,y:r.y}; anchor={x:r.x,y:r.y}; }
-    editingId=null; updateReadouts(); drawVA(); renderPlaylist(); toast('已退出编辑模式，记录未改动');
-  });
-  $('vaUndo').addEventListener('click',function(){
-    for(var i=store.records.length-1;i>=0;i--){
-      if(store.records[i].annotator_name===myName()){
-        var r=store.records.splice(i,1)[0];
-        if(editingId===r.record_id){ editingId=null; anchor=null; }
-        save(); refresh(); toast('已撤销 '+r.record_id); return;
-      }
-    }
-    toast('没有找到你的标注记录');
-  });
-  $('vaClear').addEventListener('click',function(){
-    if(!store.records.length){ toast('暂无数据'); return; }
-    if(!confirm('确定清空全部标注数据？（曲库与个人信息保留）')) return;
-    store.records=[]; store.plays={}; store.overrides={}; store.drafts={}; store.queue=[];
-    Object.keys(store.heard).forEach(function(k){ delete store.heard[k]; });
-    editingId=null; anchor=null; lk={};
-    tracks.forEach(function(t){ t.plays=0; });
-    save(); refresh(); toast('已清空全部数据','ok');
+    if(r){ anchors[cur.id]={x:r.x,y:r.y}; anchor={x:r.x,y:r.y}; syncSamFromAnchor(); }
+    editingId=null; renderSAM(); drawCanvas2(); updateReadouts(); renderPlaylist(); toast('已退出编辑模式，记录未改动');
   });
 
   /* ---------- 导出 / 导入 ---------- */
@@ -1723,13 +1891,13 @@ select.va-mini{padding:5px 4px;}
     'annotator_name','annotator_age','annotator_gender','annotator_hometown','annotator_mbti',
     'annotator_instrument','annotator_listen','annotator_styles',
     'stress_level','stress_sources','stress_note','stress_pss_score','stress_pss_level',
-    'valence','arousal','x','y','heard_ratio','play_count','elapsed_ms','saved_at','updated_at','synced','user_agent'];
+    'valence','arousal','score_scale','score_mode','is_demo','x','y','heard_ratio','play_count','elapsed_ms','saved_at','updated_at','synced','user_agent'];
   /* 同一标注人对同一首歌只保留最新一条：按 (姓名, 音频) 取 updated_at/saved_at 最新。
      传 list 时对传入数组去重（启动迁移用）；不传时对当前全部记录去重（导出用） */
   function dedupRecords(list){
-    var src=list||store.records, best={};
+    var src=list||myRecords(), best={};
     src.forEach(function(r){
-      var key=(r.annotator_name||'')+'|'+(r.audio_id||'');
+      var key=(r.annotator_name||'')+'|'+(r.file_name||r.audio_id||'');
       var t=Date.parse(r.updated_at||r.saved_at||0)||0;
       var old=best[key], ot=old?(Date.parse(old.updated_at||old.saved_at||0)||0):-1;
       if(!old||t>=ot) best[key]=r;
@@ -1739,7 +1907,7 @@ select.va-mini{padding:5px 4px;}
   function likertKeys(){
     var seen={}, out=[];
     dims().forEach(function(d){ if(!seen[d.key]){ seen[d.key]=1; out.push(d.key); } });
-    store.records.forEach(function(r){ if(r.likert) Object.keys(r.likert).forEach(function(k){ if(!seen[k]){ seen[k]=1; out.push(k); } }); });
+    myRecords().forEach(function(r){ if(r.likert) Object.keys(r.likert).forEach(function(k){ if(!seen[k]){ seen[k]=1; out.push(k); } }); });
     return out;
   }
   function allCols(){ return BASE_COLS.concat(likertKeys().map(function(k){ return 'lk_'+k; })); }
@@ -1748,28 +1916,25 @@ select.va-mini{padding:5px 4px;}
     return csvCell(r[c]);
   }
   function csvCell(v){ v=(v==null)?'':String(v); return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }
-  function needData(){ if(!store.records.length){ toast('暂无标注数据'); return false; } return true; }
-  /* 导出 CSV：默认只导当前标注人的记录（一首歌一行，改名前/其他人的不混入）；
-     all=true 导出全部人的（每人每歌一行，供多人结果汇总） */
+  function needData(){ if(!ensureAnnotator()){ toast('请先填写姓名','bad'); P.name.focus(); return false; } if(!myRecords().length){ toast('你还没有标注记录'); return false; } return true; }
+  /* 导出 CSV：只能导出当前标注人自己的记录（一首歌一行） */
   function safeName(s){ return String(s||'匿名').replace(/[\\\/:*?"<>|]/g,'_'); }
-  function expCsv(all){
+  function expCsv(){
     if(!needData()) return;
-    var me=myName();
-    var src=all?store.records.slice():store.records.filter(function(r){ return (r.annotator_name||'匿名')===me; });
-    if(!src.length){ toast('没有「'+me+'」的记录可导出（旧记录请到「全部」里看）','bad'); return; }
+    var me=myName(), src=myRecords();
     var rows=dedupRecords(src);
     var cols=allCols(), lines=[cols.join(',')], dropped=src.length-rows.length;
     rows.forEach(function(r){ lines.push(cols.map(function(c){ return cellOf(r,c); }).join(',')); });
     dl(new Blob(['\uFEFF'+lines.join('\n')],{type:'text/csv'}),
-      'VA标注_'+(all?'全部_':'')+safeName(me)+'_'+stamp()+'.csv',function(){
-      store.lastExportAt=Date.now(); save(); renderSafety();
-      toast('CSV 已保存：'+(all?'全部 ':'「'+me+'」的 ')+rows.length+' 条（一首歌一行）'+(dropped>0?('，已去掉 '+dropped+' 条旧评分'):''),'ok');
+      'VA标注_'+safeName(me)+'_'+stamp()+'.csv',function(){
+      store.lastExportBy[me]=Date.now(); save(); renderSafety();
+      toast('CSV 已保存：「'+me+'」的 '+rows.length+' 条（一首歌一行）'+(dropped>0?('，已去掉 '+dropped+' 条旧评分'):''),'ok');
     });
   }
   function expLong(){
     if(!needData()) return;
     var L=['record_id','audio_id','file_name','annotator_name','country','style','source','item','value','saved_at'], out=[L.join(',')];
-    dedupRecords().forEach(function(r){
+    dedupRecords(myRecords()).forEach(function(r){
       ['valence','arousal'].forEach(function(k){
         out.push([r.record_id,r.audio_id,r.file_name,r.annotator_name,r.country,r.style,r.source,k,r[k],r.saved_at].map(csvCell).join(','));
       });
@@ -1805,10 +1970,13 @@ select.va-mini{padding:5px 4px;}
      ['stress_note','压力描述','自填的简短描述','文本'],
      ['stress_pss_score','PSS-10 得分','知觉压力量表10题总分（最近一个月）','0 ~ 40'],
      ['stress_pss_level','PSS-10 等级','量表自动判定','较低(0-13)/中等(14-26)/较高(27-40)'],
-     ['valence','效价 Valence','消极 → 积极','−1 ~ +1'],
-     ['arousal','唤醒度 Arousal','平静 → 激动','−1 ~ +1'],
-     ['x','画布横坐标','点击位置','0 ~ 1'],
-     ['y','画布纵坐标','点击位置，越小越激动','0 ~ 1'],
+     ['valence','效价 Valence','难受 → 开心','−4 ~ +4 整数'],
+     ['arousal','唤醒度 Arousal','平静 → 激动','−4 ~ +4 整数'],
+     ['score_scale','分数范围','SAM 小人图 / 二维画布','-4..4'],
+     ['score_mode','打分方式','sam=SAM小人图，canvas=二维画布','sam / canvas'],
+     ['is_demo','是否示范样本','1=示范三首样本，0=正式曲目','0 / 1'],
+     ['x','归一化横坐标','由效价换算','0 ~ 1'],
+     ['y','归一化纵坐标','由唤醒度换算，越小越激动','0 ~ 1'],
      ['heard_ratio','实际听过比例','保存时该曲听过的最高进度','0 ~ 1'],
      ['play_count','播放次数','该曲累计播放次数','整数'],
      ['elapsed_ms','停留时长','选中该曲到保存的毫秒数','毫秒'],
@@ -1823,51 +1991,68 @@ select.va-mini{padding:5px 4px;}
     dl(new Blob(['\uFEFF'+rows.map(function(r){ return r.map(csvCell).join(','); }).join('\n')],{type:'text/csv'}),'VA变量说明_'+stamp()+'.csv');
     toast('变量说明已导出（'+rows.length+' 行）','ok');
   }
-  function expJson(){
-    if(!needData()) return;
-    dl(new Blob([JSON.stringify(store.records,null,2)],{type:'application/json'}),'VA标注_'+stamp()+'.json');
-    toast('JSON 已导出（'+store.records.length+' 条）','ok');
-  }
   function expBackup(){
-    var pack={schema:'va-annotator-backup',version:1,exported_at:new Date().toISOString(),
-      records:store.records,overrides:store.overrides,plays:store.plays,heard:store.heard,settings:store.settings,profile:store.profile};
-    dl(new Blob([JSON.stringify(pack,null,2)],{type:'application/json'}),'VA完整备份_'+stamp()+'.json',function(){
-      store.lastExportAt=Date.now(); save(); renderSafety();
-      toast('完整备份已保存','ok');
+    if(!needData()) return;
+    var me=myName();
+    var pack={schema:'va-annotator-my-backup',version:2,exported_at:new Date().toISOString(),annotator:me,
+      records:myRecords(),overrides:myOverrides(),plays:myPlays(),heardSec:myHeardSec(),drafts:myDrafts(),profile:store.profile};
+    dl(new Blob([JSON.stringify(pack,null,2)],{type:'application/json'}),'VA我的备份_'+safeName(me)+'_'+stamp()+'.json',function(){
+      store.lastExportBy[me]=Date.now(); save(); renderSafety();
+      toast('我的备份已保存（只含「'+me+'」的数据）','ok');
     });
   }
-  /* 导出菜单精简为两项：CSV（同学交作业用）+ 备份 JSON（换设备用）。
+  /* 导出菜单只有自己的 CSV + 自己的备份 JSON。
      长表 / 变量说明 / 纯记录 JSON 的函数仍保留在下方，老师若需要可把按钮加回菜单 */
-  $('vaExpCsv').addEventListener('click',function(){ expCsv(false); closeMenu(); });
-  $('vaExpCsvAll').addEventListener('click',function(){ expCsv(true); closeMenu(); });
+  $('vaExpCsv').addEventListener('click',function(){ expCsv(); closeMenu(); });
+  $('vaExpCsv2').addEventListener('click',expCsv);
   $('vaExpBackup').addEventListener('click',function(){ expBackup(); closeMenu(); });
   $('vaExpBackup2').addEventListener('click',expBackup);
   $('vaExpBtn').addEventListener('click',function(e){ e.stopPropagation(); $('vaExpMenu').classList.toggle('open'); });
   function closeMenu(){ $('vaExpMenu').classList.remove('open'); }
   document.addEventListener('click',closeMenu);
 
-  /* 导入：支持完整备份对象、纯记录数组、导出 CSV 之外的 JSON 变体 */
+  /* 导入：只接受当前标注人自己的记录；旧版完整备份里他人的记录一律忽略，绝不覆盖现有数据 */
   function importJson(text){
+    if(!ensureAnnotator()){ toast('请先填写姓名，再导入自己的备份','bad'); P.name.focus(); return; }
     var data;
     try{ data=JSON.parse(text); }catch(e){ toast('文件不是合法 JSON','bad'); return; }
-    var addRec=0, addOv=0, addPl=0;
+    var me=myName(), addRec=0, ignored=0, skippedExisting=0;
     var incoming = Array.isArray(data) ? data : (data.records||null);
-    if(!incoming && !Array.isArray(data)){
-      if(!data.plays && !data.overrides){ toast('没找到可导入的标注数据','bad'); return; }
-      incoming=[];
-    }
-    var byId={}; store.records.forEach(function(r){ byId[r.record_id]=1; });
+    if(!incoming){ toast('没找到可导入的标注数据','bad'); return; }
+    var byId={}, ownSong={};
+    store.records.forEach(function(r){ byId[r.record_id]=1;
+      if(r.annotator_name===me){ if(r.file_name) ownSong['f:'+r.file_name]=1; if(r.audio_id) ownSong['a:'+r.audio_id]=1; } });
     incoming.forEach(function(r){
       if(!r||typeof r!=='object'||r.valence==null||r.arousal==null) return;
+      if(r.annotator_name!==me){ ignored++; return; }
+      if(!isFinite(+r.valence)||!isFinite(+r.arousal)||+r.valence<-4||+r.valence>4||+r.arousal<-4||+r.arousal>4) return;
+      if(r.score_scale!=='-4..4' && Math.abs(+r.valence)<=1 && Math.abs(+r.arousal)<=1 && (r.x!=null||r.y!=null)){
+        r.valence=Math.round(+r.valence*4); r.arousal=Math.round(+r.arousal*4); r.score_scale='-4..4';
+      }
+      if((r.file_name&&ownSong['f:'+r.file_name])||(r.audio_id&&ownSong['a:'+r.audio_id])){ skippedExisting++; return; }
       if(!r.record_id) r.record_id='R-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,6);
-      if(byId[r.record_id]) return;
-      byId[r.record_id]=1; store.records.push(r); addRec++;
+      if(byId[r.record_id]){ skippedExisting++; return; }
+      byId[r.record_id]=1;
+      if(r.file_name) ownSong['f:'+r.file_name]=1;
+      if(r.audio_id) ownSong['a:'+r.audio_id]=1;
+      store.records.push(r); addRec++;
     });
-    if(data&&data.overrides) Object.keys(data.overrides).forEach(function(k){ if(!store.overrides[k]){ store.overrides[k]=data.overrides[k]; addOv++; } });
-    if(data&&data.plays) Object.keys(data.plays).forEach(function(k){ store.plays[k]=Math.max(store.plays[k]||0,data.plays[k]||0); addPl++; });
-    if(data&&data.profile&&!store.profile.name&&data.profile.name) store.profile=data.profile;
-    save(); loadProfile(); refresh();
-    toast('导入完成：新增 '+addRec+' 条记录'+(addOv?'，字段修正 '+addOv:'')+(addPl?'，播放计数 '+addPl+' 项':''),'ok');
+    var ownPack = data && !Array.isArray(data) && (data.annotator===me || (data.profile&&data.profile.name===me));
+    if(ownPack){
+      if(data.overrides) Object.keys(data.overrides).forEach(function(k){ if(!myOverrides()[k]) myOverrides()[k]=data.overrides[k]; });
+      if(data.plays) Object.keys(data.plays).forEach(function(k){ myPlays()[k]=Math.max(myPlays()[k]||0,data.plays[k]||0); });
+      if(data.heardSec) Object.keys(data.heardSec).forEach(function(k){ myHeardSec()[k]=Math.max(myHeardSec()[k]||0,data.heardSec[k]||0); });
+      if(data.drafts) Object.keys(data.drafts).forEach(function(k){ if(!myDrafts()[k]) myDrafts()[k]=data.drafts[k]; });
+      if(data.profile&&data.profile.name===me&&!store.profile.age&&!store.profile.mbti){
+        store.profile=Object.assign(blankProfile(me),data.profile,{name:me});
+        store.profiles[me]=JSON.parse(JSON.stringify(store.profile));
+      }
+      tracks.forEach(function(t){ t.plays=t.demo?(t.plays||0):(myPlays()[t.id]||0); });
+    }
+    save(); loadProfile(); loadCurrentSelection(); refresh();
+    toast('导入完成：新增自己的记录 '+addRec+' 条'
+      +(skippedExisting?'，已跳过已有歌曲 '+skippedExisting+' 条（不覆盖现有分数）':'')
+      +(ignored?'，已忽略他人记录 '+ignored+' 条':''),'ok');
   }
   function bindImport(btnId){
     $(btnId).addEventListener('click',function(){ $('vaImpFile').click(); });
@@ -1889,29 +2074,37 @@ select.va-mini{padding:5px 4px;}
       body:JSON.stringify({schema:'va-annotator-record',version:2,sent_at:new Date().toISOString(),record:rec})})
       .then(function(r){ return r.ok; }).catch(function(){ return false; });
   }
-  function renderSync(){
-    var el=$('vaSyncState'), url=(store.settings.apiUrl||'').trim();
-    if(!url){ el.innerHTML='当前 <b>仅本地存储</b>（浏览器 localStorage）。填上后端地址后，每条标注会自动推送一份。'; return; }
-    el.innerHTML='后端 <b>'+esc(url)+'</b> · 待同步 <b>'+store.queue.length+'</b> 条'+(store.queue.length?'（可点「重试同步」再推一次）':' ✅');
+  function pushRecord(rec){
+    if(!rec||!(store.settings.apiUrl||'').trim()) return;
+    pushRemote(rec).then(function(ok){
+      rec.synced=ok?1:0;
+      store.queue=store.queue.filter(function(q){ return q.record_id!==rec.record_id; });
+      if(!ok) store.queue.push(JSON.parse(JSON.stringify(rec)));
+      save();
+    });
   }
   function syncQueue(){
-    var q=store.queue.slice();
-    if(!q.length){ toast('没有待同步的记录'); renderSync(); return; }
-    var left=[], chain=Promise.resolve();
-    q.forEach(function(rec){
+    if(!(store.settings.apiUrl||'').trim()||!store.queue.length) return;
+    var q=store.queue.slice(), left=[], chain=Promise.resolve();
+    q.forEach(function(item){
       chain=chain.then(function(){
-        return pushRemote(rec).then(function(ok){ rec.synced=ok?1:0; if(!ok) left.push(rec); });
+        return pushRemote(item).then(function(ok){
+          var rec=store.records.filter(function(r){ return r.record_id===item.record_id; })[0];
+          if(rec) rec.synced=ok?1:0;
+          if(!ok) left.push(item);
+        });
       });
     });
-    chain.then(function(){ store.queue=left; save(); renderSync();
-      toast(left.length?('还有 '+left.length+' 条未同步'):'☁ 全部已同步至后端','ok'); });
+    chain.then(function(){ store.queue=left; save();
+      if(left.length) toast('还有 '+left.length+' 条记录未同步到后端，本地数据已保存','bad'); });
   }
-  $('vaSyncBtn').addEventListener('click',syncQueue);
 
   /* ---------- 曲库缓存（IndexedDB，刷新不丢音频） ---------- */
-  var IDB=null;
+  var IDB=null, idbPromise=null, idbWarned=false;
   function idbOpen(){
-    return new Promise(function(res,rej){
+    if(IDB) return Promise.resolve(IDB);
+    if(idbPromise) return idbPromise;
+    idbPromise=new Promise(function(res,rej){
       if(!window.indexedDB){ rej(new Error('no-idb')); return; }
       var rq;
       try{ rq=indexedDB.open('va_lib',1); }catch(e){ rej(e); return; }
@@ -1919,13 +2112,24 @@ select.va-mini{padding:5px 4px;}
       rq.onsuccess=function(){ IDB=rq.result; res(IDB); };
       rq.onerror=function(){ rej(rq.error||new Error('idb-error')); };
     });
+    return idbPromise;
   }
   function idbPut(o){
-    if(!IDB) return Promise.resolve(false);
-    return new Promise(function(res){
-      try{ var tx=IDB.transaction('files','readwrite'); tx.objectStore('files').put(o);
-        tx.oncomplete=function(){ res(true); }; tx.onerror=function(){ res(false); }; }
-      catch(e){ res(false); }
+    /* 导入可能发生在缓存打开之前：排队等打开后再写；写失败必须出声，不能刷新后才发现曲库没了 */
+    return idbOpen().then(function(db){
+      return new Promise(function(res){
+        try{ var tx=db.transaction('files','readwrite'); tx.objectStore('files').put(o);
+          tx.oncomplete=function(){ res(true); }; tx.onerror=function(){ res(false); }; }
+        catch(e){ res(false); }
+      });
+    }).then(function(ok){
+      if(!ok&&!idbWarned){ idbWarned=true;
+        toast('⚠ 音频本机缓存失败：刷新后需要重新导入音频（已打分数不受影响）','bad'); }
+      return ok;
+    }).catch(function(){
+      if(!idbWarned){ idbWarned=true;
+        toast('⚠ 音频本机缓存失败：刷新后需要重新导入音频（已打分数不受影响）','bad'); }
+      return false;
     });
   }
   function idbAll(){
@@ -1936,43 +2140,22 @@ select.va-mini{padding:5px 4px;}
       catch(e){ res([]); }
     });
   }
-  function idbClear(){
-    if(!IDB) return Promise.resolve(false);
-    return new Promise(function(res){
-      try{ var tx=IDB.transaction('files','readwrite'); tx.objectStore('files').clear();
-        tx.oncomplete=function(){ res(true); }; tx.onerror=function(){ res(false); }; }
-      catch(e){ res(false); }
-    });
-  }
-  function idbDel(id){
-    if(!IDB) return Promise.resolve(false);
-    return new Promise(function(res){
-      try{ var tx=IDB.transaction('files','readwrite'); tx.objectStore('files').delete(id);
-        tx.oncomplete=function(){ res(true); }; tx.onerror=function(){ res(false); }; }
-      catch(e){ res(false); }
-    });
-  }
   function restoreLib(){
-    if(!store.settings.remember) return;
     idbOpen().then(idbAll).then(function(list){
       if(!list || !list.length){
-        if(store.records.length) toast('检测到 '+store.records.length+' 条历史标注，重新导入同一批音频即可继续','ok');
+        if(myRecords().length) toast('检测到你有 '+myRecords().length+' 条历史标注，重新导入同一批音频即可继续','ok');
         return;
       }
       var seen={}; tracks.forEach(function(t){ seen[t.id]=1; });
       var n=0;
       list.forEach(function(o){
         if(seen[o.id]||!o.blob) return; seen[o.id]=1;
-        tracks.push({id:o.id,name:o.name,url:URL.createObjectURL(o.blob),parsed:parseName(o.name),plays:store.plays[o.id]||0});
+        tracks.push({id:o.id,name:o.name,url:URL.createObjectURL(o.blob),parsed:parseName(o.name),plays:myPlays()[o.id]||0});
         n++;
       });
       if(n){ refresh(); if(curIndex<0) selectTrack(0); toast('已从本机缓存恢复 '+n+' 首音频','ok'); }
     }).catch(function(){});
   }
-  $('vaLibClear').addEventListener('click',function(){
-    if(!confirm('清除浏览器中缓存的音频文件？\n标注记录不受影响，下次需重新导入音频。')) return;
-    idbOpen().then(idbClear).then(function(ok){ toast(ok?'已清除缓存音频':'清除失败（可能本环境不支持缓存）',ok?'ok':'bad'); }).catch(function(){ toast('本环境不支持曲库缓存','bad'); });
-  });
 
   /* ---------- 设置 ---------- */
   function applyTheme(t){
@@ -1988,22 +2171,9 @@ select.va-mini{padding:5px 4px;}
     toast('已切换到'+(theme==='dark'?'深色':'浅色')+'模式');
   });
   function loadSettings(){
-    $('vaStrict').value=String(store.settings.strict);
-    $('vaApiUrl').value=store.settings.apiUrl||'';
-    $('vaRemember').checked=!!store.settings.remember;
     $('vaRand').checked=!!store.settings.rand;
     applyTheme(store.settings.theme||'light');
-    renderSync();
   }
-  $('vaStrict').addEventListener('change',function(){
-    store.settings.strict=+this.value; save(); updateReadouts();
-    toast('最少听满：'+(this.value==='0'?'不限制':Math.round(+this.value*100)+'%'));
-  });
-  $('vaApiUrl').addEventListener('input',function(){ store.settings.apiUrl=this.value.trim(); save(); renderSync(); });
-  $('vaRemember').addEventListener('change',function(){
-    store.settings.remember=this.checked; save();
-    toast(this.checked?'已开启曲库缓存：下次打开自动恢复音频':'已关闭曲库缓存');
-  });
 
   /* ---------- 手动修正字段 ---------- */
   var FIXIDS={country:'vaFCountry',style:'vaFStyle',track:'vaFTrack',segment:'vaFSeg',lyric:'vaFLyric'};
@@ -2014,15 +2184,25 @@ select.va-mini{padding:5px 4px;}
   }
   for(var fk in FIXIDS){ (function(k){ $(FIXIDS[k]).addEventListener('input',function(){ applyFix(k); }); })(fk); }
   $('vaFSource').addEventListener('change',function(){ applyFix('source'); });
+  for(var fk2 in FIXIDS){ $(FIXIDS[fk2]).addEventListener('focus',function(){
+    if(!hasName()&&!P.name.value.trim()) requireName('手动修正字段'); }); }
+  $('vaFSource').addEventListener('focus',function(){
+    if(!hasName()&&!P.name.value.trim()) requireName('手动修正字段'); });
   function applyFix(k){
     if(!cur) return;
-    var o=store.overrides[cur.id]||(store.overrides[cur.id]={});
+    if(!hasName()){
+      if(!P.name.value.trim()) return;
+      var snap={}; for(var kk in FIXIDS) snap[kk]=$(FIXIDS[kk]).value; snap.source=$('vaFSource').value;
+      if(!ensureAnnotator()) return;
+      for(var kk2 in FIXIDS) $(FIXIDS[kk2]).value=snap[kk2]; $('vaFSource').value=snap.source;
+    }
+    var o=myOverrides()[cur.id]||(myOverrides()[cur.id]={});
     o[k]=(k==='source'?$('vaFSource').value:$(FIXIDS[k]).value).trim();
     save(); renderNow(); renderPlaylist();
   }
 
   /* ---------- 记录面板（左栏 · 曲库下方，常驻可见） ---------- */
-  var recFilter='mine', recQuery='';
+  var recQuery='';
   /* 记录面板可折叠：折叠后左栏空间全给曲库 */
   var recPanel=$('vaRecPanel');
   function applyRecFold(){
@@ -2044,64 +2224,50 @@ select.va-mini{padding:5px 4px;}
   $('vaRecBtn').addEventListener('click',function(){ focusRecords(); });
   $('vaOpenRec').addEventListener('click',function(){ focusRecords(); });
   $('vaRecSearch').addEventListener('input',function(){ recQuery=this.value.trim().toLowerCase(); renderRecords(); });
-  $('vaRecFilter').addEventListener('click',function(e){
-    var b=e.target.closest('button'); if(!b) return;
-    recFilter=b.dataset.r;
-    Array.prototype.forEach.call(this.children,function(x){ x.classList.toggle('on',x===b); });
-    renderRecords();
-  });
   function renderRecords(){
-    var all=store.records.slice().reverse();
-    var list=all.filter(function(r){
-      if(recFilter==='mine' && r.annotator_name!==myName()) return false;
+    var mine=myRecords().slice().reverse();
+    var list=mine.filter(function(r){
       if(!recQuery) return true;
-      var hay=(r.file_name+' '+r.country+' '+r.style+' '+r.annotator_name+' '+r.record_id).toLowerCase();
+      var ti=tracks.findIndex(function(t){ return t.id===r.audio_id || t.name===r.file_name; });
+      var hay=((ti>=0&&!tracks[ti].demo)?('歌曲 '+(formalTracks().indexOf(tracks[ti])+1)):(r.file_name||'')).toLowerCase();
       return hay.indexOf(recQuery)>=0;
     });
-    $('vaRecSub').textContent=list.length+' / '+store.records.length+' 条'+(recFilter==='mine'?' · 我的':' · 全部');
+    $('vaRecSub').textContent=hasName()?(list.length+' / '+mine.length+' 条 · 只显示我的'):'请先填写姓名';
     var el=$('vaRecList');
-    /* "我的"筛选会藏起改名前（匿名）或其他标注人的记录——数量对不上时给出提示，免得以为丢数据 */
-    var others=0; all.forEach(function(r){ if(r.annotator_name!==myName()) others++; });
-    var hint=(recFilter==='mine'&&others>0)?'<div class="va-hint" style="padding:0 2px 8px">另有 '+others+' 条其他标注人（或你改名前）的记录被「我的」筛掉了，点右上「全部」可见</div>':'';
-    if(!list.length){
-      el.innerHTML='<div class="va-empty">'+(store.records.length?'没有匹配的记录':'还没有任何标注记录<br>先导入音频打一条分试试')+'</div>';
+    if(!hasName()){
+      el.innerHTML='<div class="va-empty">填写姓名后，只显示你自己的标注记录</div>';
       return;
     }
-    el.innerHTML=hint+list.map(function(r){
-      var meta=[r.country,r.style,r.track_no?('曲'+r.track_no):'',r.source].filter(Boolean).join(' · ');
-      var mine=r.annotator_name===myName();
+    if(!list.length){
+      el.innerHTML='<div class="va-empty">'+(mine.length?'没有匹配的记录':'你还没有标注记录<br>先导入音频打一条分试试')+'</div>';
+      return;
+    }
+    el.innerHTML=list.map(function(r){
+      var ti2=tracks.findIndex(function(t){ return t.id===r.audio_id || t.name===r.file_name; });
+      var recTitle=(r.is_demo||(ti2>=0&&tracks[ti2].demo))?(r.file_name||'示范样本'):(ti2>=0?('歌曲 '+(formalTracks().indexOf(tracks[ti2])+1)):'正式歌曲记录');
       return '<div class="va-rec" data-id="'+esc(r.record_id)+'">'
         +'<div class="va-rec-top"><div style="flex:1;min-width:0">'
-        +'<div class="va-rec-name">'+esc(r.file_name||r.audio_id)+'</div>'
-        +'<div class="va-rec-meta">'+esc((meta||'字段未填')+' · '+recTime(r.saved_at)+(r.updated_at?'（已改）':'')+' · ▶'+(r.play_count||0))+'</div>'
-        +'</div><span class="va-tag'+(mine?'':' other')+'">'+esc(mine?'我':r.annotator_name)+'</span></div>'
+        +'<div class="va-rec-name">'+esc(recTitle)+'</div>'
+        +'<div class="va-rec-meta">'+esc(recTime(r.saved_at)+(r.updated_at?'（已改）':'')+' · ▶'+(r.play_count||0))+'</div>'
+        +'</div><span class="va-tag">我</span></div>'
         +'<div class="va-rec-vals">'
-        +'<div class="va-rec-val '+(r.valence>=0?'pos':'neg')+'"><span>效价 V</span><b>'+fmtV(+r.valence)+'</b></div>'
-        +'<div class="va-rec-val '+(r.arousal>=0?'pos':'neg')+'"><span>唤醒 A</span><b>'+fmtV(+r.arousal)+'</b></div>'
+        +'<div class="va-rec-val '+(r.valence>=0?'pos':'neg')+'"><span>效价 V</span><b>'+fmtScore(+r.valence)+'</b></div>'
+        +'<div class="va-rec-val '+(r.arousal>=0?'pos':'neg')+'"><span>唤醒 A</span><b>'+fmtScore(+r.arousal)+'</b></div>'
         +dims().map(function(d){ var v=r.likert?r.likert[d.key]:null;
             return '<div class="va-rec-val"><span>'+esc(d.label)+'</span><b>'+(v==null?'—':v)+'</b></div>'; }).join('')
         +'<div class="va-rec-val"><span>MBTI</span><b style="font-size:12px">'+esc(r.annotator_mbti||'—')+'</b></div>'
         +'</div>'
-        +'<div class="va-rec-act">'
-          +(mine?'<button class="va-btn tiny" data-act="edit" type="button">✎ 修改这条</button>':'')
-          +'<button class="va-btn tiny ghost bad" data-act="del" type="button">🗑 删除</button></div>'
+        +'<div class="va-rec-act"><button class="va-btn tiny" data-act="edit" type="button">✎ 修改这条</button></div>'
         +'</div>';
     }).join('');
   }
   $('vaRecList').addEventListener('click',function(e){
-    var b=e.target.closest('[data-act]'); if(!b) return;
+    var b=e.target.closest('[data-act="edit"]'); if(!b) return;
     var id=b.closest('.va-rec').dataset.id, r=recById(id); if(!r) return;
-    if(b.dataset.act==='del'){
-      if(!confirm('删除这条记录？\n'+(r.file_name||'')+'\n（标注人：'+(r.annotator_name||'匿名')+'，V='+fmtV(+r.valence)+' A='+fmtV(+r.arousal)+'）\n\n删除后无法恢复，导出过的 CSV/备份不受影响。')) return;
-      store.records=store.records.filter(function(x){ return x.record_id!==id; });
-      if(editingId===id){ editingId=null; anchor=null; }
-      save(); renderRecords(); refresh(); toast('已删除 '+id);
-    }else{
-      var i=tracks.findIndex(function(t){ return t.id===r.audio_id; });
-      if(i<0){ toast('这首不在当前曲库里，先把对应音频文件导入','bad'); return; }
-      selectTrack(i,true);   /* 显式点了「修改这条」，跳过重复打分确认 */
-      toast('已载入该条标注，改完点「更新这条标注」');
-    }
+    var i=tracks.findIndex(function(t){ return t.id===r.audio_id || t.name===r.file_name; });
+    if(i<0){ toast('这首不在当前曲库里，先把对应音频文件导入','bad'); return; }
+    selectTrack(i,true);
+    toast('已载入该条标注，改完点「更新这条标注」');
   });
 
   /* ---------- 快捷键弹窗 ---------- */
@@ -2124,10 +2290,10 @@ select.va-mini{padding:5px 4px;}
     if(tag==='button'&&(e.code==='Space'||e.key==='Enter')) return;
     var big=e.shiftKey?0.02:0.005;
     if(e.code==='Space'){ e.preventDefault(); togglePlay(); }
-    else if(e.key==='ArrowRight'){ if(anchor){ e.preventDefault(); nudge(big,0); } else seekBy(5); }
-    else if(e.key==='ArrowLeft'){ if(anchor){ e.preventDefault(); nudge(-big,0); } else seekBy(-5); }
-    else if(e.key==='ArrowUp'){ e.preventDefault(); nudge(0,-big); }
-    else if(e.key==='ArrowDown'){ e.preventDefault(); nudge(0,big); }
+    else if(e.key==='ArrowRight'){ if(cur){ e.preventDefault(); nudge(1,0); } else seekBy(5); }
+    else if(e.key==='ArrowLeft'){ if(cur){ e.preventDefault(); nudge(-1,0); } else seekBy(-5); }
+    else if(e.key==='ArrowUp'){ e.preventDefault(); nudge(0,-1); }
+    else if(e.key==='ArrowDown'){ e.preventDefault(); nudge(0,1); }
     else if(/^[1-9]$/.test(e.key)){
       var dd=dims()[activeDim];
       if(dd && cur){ e.preventDefault(); setLk(activeDim, Math.min(dd.scale, +e.key)); }
@@ -2138,7 +2304,7 @@ select.va-mini{padding:5px 4px;}
     else if(e.key==='n'||e.key==='N') nextTrack();
     else if(e.key==='p'||e.key==='P') prevTrack();
     else if(e.key==='s'||e.key==='S') saveAndNext();
-    else if(e.key==='r'||e.key==='R'){ if(audio.src){ audio.currentTime=0; audio.play().catch(function(){}); } }
+    else if(e.key==='r'||e.key==='R'){ if(audio.src){ lastPlayPos=null; audio.currentTime=0; audio.play().catch(function(){}); } }
     else if(e.key==='x'||e.key==='X') $('vaClearAnchor').click();
     else if(e.key==='d'||e.key==='D'){ var c=$('vaRand'); c.checked=!c.checked; store.settings.rand=c.checked; save(); toast('随机发曲：'+(c.checked?'开':'关')); }
     else if(e.key==='?'||(e.key==='/'&&e.shiftKey)) openModal(true);
@@ -2160,67 +2326,28 @@ select.va-mini{padding:5px 4px;}
     if(e.key!==KEY||!e.newValue) return;
     var p; try{ p=JSON.parse(e.newValue); }catch(err){ return; }
     if(!p||typeof p!=='object') return;
-    store.records=p.records||[]; store.plays=p.plays||{};
-    store.drafts=p.drafts||{}; store.overrides=p.overrides||{};
-    store.queue=p.queue||[]; store.heard=p.heard||{};
-    store.lastExportAt=p.lastExportAt||0;
-    store.dedupDone=p.dedupDone; store.dedupRemoved=0;
-    store.settings=Object.assign(empty().settings,p.settings||{});
-    store.profile=Object.assign(empty().profile,p.profile||{});
-    if(!store.profile.stress) store.profile.stress={level:'',sources:[],note:'',pss:null};
-    heard=store.heard;
-    loadProfile(); loadSettings(); applyRecFold(); fillFix(); refresh();
-    toast('已同步其他标签页的最新数据');
+    var currentName=myName(), currentTheme=theme;
+    store.records=p.records||[]; store.queue=p.queue||[];
+    store.profiles=p.profiles||{}; store.overridesBy=p.overridesBy||{}; store.playsBy=p.playsBy||{};
+    store.draftsBy=p.draftsBy||{}; store.heardBy=p.heardBy||{}; store.heardSecBy=p.heardSecBy||{};
+    store.lastExportBy=p.lastExportBy||{};
+    store.settings=Object.assign(empty().settings,p.settings||{},{strict:0.8,remember:true,theme:currentTheme});
+    /* 其他标签页切换姓名不能把本页正在打分的人换掉 */
+    if(currentName&&store.profiles[currentName])
+      store.profile=Object.assign(blankProfile(currentName),JSON.parse(JSON.stringify(store.profiles[currentName])),{name:currentName});
+    else if(!currentName) store.profile=blankProfile('');
+    tracks.forEach(function(t){ t.plays=t.demo?(t.plays||0):(myPlays()[t.id]||0); });
+    var ae=document.activeElement;
+    if(!(ae&&/INPUT|SELECT|TEXTAREA/.test(ae.tagName||''))){
+      loadProfile(); loadSettings(); fillFix();
+    }
+    applyRecFold(); refresh();
   });
 
   /* ---------- 启动 ---------- */
-  /* 画布自适应：桌面端 JS 写显式边长（中栏其余元素占多少，画布就吃多少，整页不滚动）；
-     手机/iPad 竖屏交给纯 CSS 正方（::before padding-top），JS 不执行画布也在 */
-  function fitCanvas(){
-    var box=document.querySelector('.va-vaspace'); if(!box) return;
-    var center=box.parentNode; if(!center) return;
-    /* ≤940px（手机 / iPad 竖屏）：清掉 JS 尺寸 + 去掉 fixed，走 CSS 正方 */
-    if(window.matchMedia && window.matchMedia('(max-width:940px)').matches){
-      box.classList.remove('fixed');
-      if(box.style.width){ box.style.width=''; box.style.height=''; }
-      root.style.setProperty('--canvas-w','100%');
-      return;
-    }
-    var others=0, vis=0, i, ch;
-    for(i=0;i<center.children.length;i++){
-      ch=center.children[i];
-      if(ch===box||ch.hidden) continue;
-      others+=ch.offsetHeight; vis++;
-    }
-    var avail=center.clientHeight-others-10*vis-6;   /* 10=flex gap，6=下padding+余量 */
-    /* 高吃满剩余空间（上限780）；宽取 栏宽/1000/高的1.5倍 最小者——尽可能又宽又长，且不滚动 */
-    var h=Math.floor(Math.min(780,Math.max(240,avail)));
-    var w=Math.floor(Math.min((center.clientWidth||1000)-8,1000,h*1.5));
-    /* 标题 / 保存按钮 / 操作行 / 修正面板一律跟画布同宽——整列对齐，不留多余宽度 */
-    root.style.setProperty('--canvas-w',w+'px');
-    if(box.style.width!==w+'px'||box.style.height!==h+'px'){
-      box.style.width=w+'px'; box.style.height=h+'px'; box.classList.add('fixed');
-    }
-  }
-  /* 播放条真实高度 → CSS 变量，卡片据此留位（条子换行变高也不会挡内容） */
-  (function(){
-    var bar=document.querySelector('.va-bottom'); if(!bar) return;
-    var set=function(){ document.documentElement.style.setProperty('--player-h',(bar.offsetHeight||58)+'px'); };
-    set();
-    if(window.ResizeObserver){ new ResizeObserver(set).observe(bar); }
-    else { window.addEventListener('resize',set); }
-  })();
   loadProfile(); updateMbtiLink(); bindProfile();
   loadSettings(); applyRecFold(); renderLikert();
-  refresh(); fillFix(); sizeCanvas(); fitCanvas();
-  restoreLib();
-  if(window.ResizeObserver){ new ResizeObserver(sizeCanvas).observe(cv); } else { window.addEventListener('resize',sizeCanvas); }
-  /* 中栏高度变化（窗口缩放 / 展开"手动修正"）→ 重算画布边长，保证不滚动 */
-  var centerEl=document.querySelector('.va-center');
-  if(window.ResizeObserver && centerEl){ new ResizeObserver(fitCanvas).observe(centerEl); }
-  else { window.addEventListener('resize',fitCanvas); }
-  Array.prototype.forEach.call(document.querySelectorAll('.va-center details'),function(d){
-    d.addEventListener('toggle',fitCanvas);
-  });
+  refresh(); fillFix(); fitCanvas();
+  restoreLib(); syncQueue();
 })();
 </script>
